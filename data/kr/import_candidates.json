@@ -1,10 +1,29 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-01",
-  "generatedAt": "2026-12-01T00:15:15.571Z",
+  "generatedAt": "2026-12-01T14:57:43.405Z",
   "status": "verification_required",
   "characters": [],
-  "supports": [],
+  "supports": [
+    {
+      "id": 30325,
+      "name": "ダンツフレーム (SSR)",
+      "status": "verification_required",
+      "reason": "ID is above current KR verified support boundary 30263; verify KR release before promotion."
+    },
+    {
+      "id": 30326,
+      "name": "エアシャカール (SSR)",
+      "status": "verification_required",
+      "reason": "ID is above current KR verified support boundary 30263; verify KR release before promotion."
+    },
+    {
+      "id": 30327,
+      "name": "ビリーヴ (SSR)",
+      "status": "verification_required",
+      "reason": "ID is above current KR verified support boundary 30263; verify KR release before promotion."
+    }
+  ],
   "supportMaxId": 30263,
   "notes": [
     "JP changes never auto-promote to KR.",

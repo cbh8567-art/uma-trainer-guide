@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-01",
-  "generatedAt": "2026-12-01T00:15:15.571Z",
-  "openCount": 96,
+  "generatedAt": "2026-12-01T14:57:43.405Z",
+  "openCount": 100,
   "items": [
     {
       "key": "supports:removed:30321",
@@ -50,6 +50,54 @@
       "status": "open",
       "firstSeenAt": "2026-10-02T00:37:28.902Z",
       "lastSeenAt": "2026-10-02T00:37:28.902Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:10150",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "10150",
+      "name": "ビリーヴ (R)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-01T14:57:43.405Z",
+      "lastSeenAt": "2026-12-01T14:57:43.405Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30325",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30325",
+      "name": "ダンツフレーム (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-01T14:57:43.405Z",
+      "lastSeenAt": "2026-12-01T14:57:43.405Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30326",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30326",
+      "name": "エアシャカール (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-01T14:57:43.405Z",
+      "lastSeenAt": "2026-12-01T14:57:43.405Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30327",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30327",
+      "name": "ビリーヴ (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-01T14:57:43.405Z",
+      "lastSeenAt": "2026-12-01T14:57:43.405Z",
       "note": ""
     },
     {

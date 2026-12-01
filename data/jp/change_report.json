@@ -1,29 +1,51 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-01",
-  "checkedAt": "2026-12-01T00:15:15.571Z",
+  "checkedAt": "2026-12-01T14:57:43.405Z",
   "status": "pass",
   "summary": {
-    "added": 0,
+    "added": 4,
     "removed": 0,
     "modified": 0
   },
   "collections": {
     "catalog": {
-      "count": 568,
+      "count": 572,
       "previousCount": 568,
-      "changed": false,
+      "changed": true,
       "status": "pass",
       "changes": {
-        "addedCount": 0,
+        "addedCount": 4,
         "removedCount": 0,
         "modifiedCount": 0,
-        "addedIds": [],
+        "addedIds": [
+          "10150",
+          "30325",
+          "30326",
+          "30327"
+        ],
         "removedIds": [],
         "modifiedIds": []
       },
       "details": {
-        "added": [],
+        "added": [
+          {
+            "id": "10150",
+            "name": "ビリーヴ (R)"
+          },
+          {
+            "id": "30325",
+            "name": "ダンツフレーム (SSR)"
+          },
+          {
+            "id": "30326",
+            "name": "エアシャカール (SSR)"
+          },
+          {
+            "id": "30327",
+            "name": "ビリーヴ (SSR)"
+          }
+        ],
         "removed": [],
         "modified": []
       }

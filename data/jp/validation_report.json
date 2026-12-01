@@ -2,33 +2,55 @@
   "schemaVersion": 1,
   "updated": "2026-12-01",
   "status": "pass",
-  "checkedAt": "2026-12-01T00:15:15.571Z",
+  "checkedAt": "2026-12-01T14:57:43.405Z",
   "fatal": [],
   "warnings": [],
   "collections": {
     "catalog": {
       "source": "https://raw.githubusercontent.com/daftuyda/UmaTools/main/public/assets/support_hints.json",
-      "count": 568,
-      "contentSha256": "415452450c39dd469636cf3dbfafa0c60ff7296756eb7f931027105e1b9714ac",
+      "count": 572,
+      "contentSha256": "6a22763fe19cd367fb9b14dca972524362ba6fa40b469675d74a9e1c1471825a",
       "duplicateIds": [],
       "status": "pass",
       "previousCount": 568,
       "removedCount": 0,
       "removedRatio": 0,
       "changes": {
-        "addedCount": 0,
+        "addedCount": 4,
         "removedCount": 0,
         "modifiedCount": 0,
-        "addedIds": [],
+        "addedIds": [
+          "10150",
+          "30325",
+          "30326",
+          "30327"
+        ],
         "removedIds": [],
         "modifiedIds": []
       },
       "changeDetails": {
-        "added": [],
+        "added": [
+          {
+            "id": "10150",
+            "name": "ビリーヴ (R)"
+          },
+          {
+            "id": "30325",
+            "name": "ダンツフレーム (SSR)"
+          },
+          {
+            "id": "30326",
+            "name": "エアシャカール (SSR)"
+          },
+          {
+            "id": "30327",
+            "name": "ビリーヴ (SSR)"
+          }
+        ],
         "removed": [],
         "modified": []
       },
-      "changed": false
+      "changed": true
     },
     "supports": {
       "source": "https://raw.githubusercontent.com/Tsuyuchan-jp/umamusume-data/main/data/supports.json",
@@ -158,7 +180,7 @@
     "missingSupportHintSkillIds": []
   },
   "changeTotals": {
-    "added": 0,
+    "added": 4,
     "removed": 0,
     "modified": 0
   }
