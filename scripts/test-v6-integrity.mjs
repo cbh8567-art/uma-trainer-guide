@@ -28,7 +28,7 @@ ok(meta.recentSupportIdFloor===30256&&[30256,30257,30258,30259,30260,30261,30262
 const supportFilterSource=index.match(/function isKoreanImplementedSupport\(card\)\{[\s\S]*?\n\}/)?.[0];
 if(supportFilterSource){
   const isKoreanImplementedSupport=new Function("KOREA_SERVER_DATA",`${supportFilterSource};return isKoreanImplementedSupport`)(meta);
-  ok([30258,30259,30260,30261,30262,30263].every(id=>isKoreanImplementedSupport({id}))&&!isKoreanImplementedSupport({id:30264})&&!isKoreanImplementedSupport({id:30324}),"KR must include all verified releases 30258-30263 and exclude JP-future cards");
+  ok([30258,30259,30260,30261,30262,30263].every(id=>isKoreanImplementedSupport({id}))&&[30264,30324,30325,30326,30327].every(id=>!isKoreanImplementedSupport({id})),"KR must include all verified releases 30258-30263 and exclude JP-future cards");
 }else errors.push("KR support filter is missing");
 const jpSupports=await read("data/jp/current/supports.json");
 const verifiedDetails=await read("data/jp/verified_support_details.json");
@@ -57,11 +57,11 @@ ok(Number(meta.implementedUmaCards)===218,"KR 11/26 must include 218 released Um
 const uma=await read("data/kr/uma_ids.json");
 ok(Array.isArray(uma.ids)&&uma.ids.length===218&&uma.count===218,"KR uma allowlist count must be 218");
 for(const id of [103103,104003,113301,111301,108802,108902])ok(uma.ids.includes(id),`released KR uma id ${id} is missing`);
-for(const id of [100903,110802,102903,107501])ok(!uma.ids.includes(id),`JP-only future KR uma id ${id} must remain excluded`);
+for(const id of [100903,110802,102903,107501,112102,111102])ok(!uma.ids.includes(id),`JP-only future KR uma id ${id} must remain excluded`);
 const jpRelease=await read("data/jp/verified_releases.json");
 ok(jpRelease.scope==="jp"&&jpRelease.schemaVersion===1&&index.includes("./data/jp/verified_releases.json"),"verified JP release overlay must load");
-for(const id of [102903,107501])ok(jpRelease.characters.some(x=>Number(x.id)===id&&x.name),"Nov JP character missing: "+id);
-for(const id of [30324,30259,30263,30257,30260])ok(jpRelease.supports.some(x=>Number(x.id)===id&&x.rarity==="SSR"),"verified support fallback missing: "+id);
+for(const id of [102903,107501,112102,111102])ok(jpRelease.characters.some(x=>Number(x.id)===id&&x.name),"Nov JP character missing: "+id);
+for(const id of [30324,30325,30326,30327,30259,30263,30257,30260])ok(jpRelease.supports.some(x=>Number(x.id)===id&&x.rarity==="SSR"),"verified support fallback missing: "+id);
 ok(jpRelease.otherSupports.some(x=>Number(x.id)===20102&&x.rarity==="SR"),"SR Stay Gold release metadata missing");
 ok(index.includes("mergeVerifiedReleaseCharacters")&&index.includes("addVerifiedReleaseSupports"),"verified releases must merge into normal and cached runtime");
 const krUpcoming=await read("data/kr/upcoming.json");

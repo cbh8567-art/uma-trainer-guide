@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-01",
   "scope": "jp",
   "note": "원본 스냅샷에 없는 출시검증 캐릭터·SSR 보완. 한국 서버에서 사용 중인 30257/30259/30260/30263 카드도 누락 대비. 원본 우선, 스킬·이벤트 미확인 수치 미기재.",
   "characters": [
@@ -23,6 +23,26 @@
       "sourceUrl": "https://umamusume.jp/news/detail?id=3547",
       "cardUrl": "https://gametora.com/ja/umamusume/characters/107501-daring-tact",
       "portraitUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1075_107501.png"
+    },
+    {
+      "id": 112102,
+      "name": "[Décoration sacrée]デュランダル",
+      "skillsByAwakening": {},
+      "releaseDate": "2026-11-30",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3567",
+      "cardUrl": "https://gametora.com/ja/umamusume/characters/112102-durandal",
+      "portraitUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1121_112102.png"
+    },
+    {
+      "id": 111102,
+      "name": "[ソアー・ウィズ・ドリームズ]エアメサイア",
+      "skillsByAwakening": {},
+      "releaseDate": "2026-11-30",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3567",
+      "cardUrl": "https://gametora.com/ja/umamusume/characters/111102-air-messiah",
+      "portraitUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1111_111102.png"
     }
   ],
   "supports": [
@@ -41,6 +61,54 @@
       "reviewStatus": "official_release_only",
       "sourceUrl": "https://umamusume.jp/news/detail?id=3535",
       "cardUrl": "https://gametora.com/ja/umamusume/supports/30324-no-reason"
+    },
+    {
+      "id": 30325,
+      "name": "[繋がる笑顔、ノエルの記憶]ダンツフレーム",
+      "title": "繋がる笑顔、ノエルの記憶",
+      "characterName": "ダンツフレーム",
+      "characterId": 1092,
+      "type": "guts",
+      "rarity": "SSR",
+      "commandId": 103,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-11-30",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3567",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30325-dantsu-flame"
+    },
+    {
+      "id": 30326,
+      "name": "[silent_night.log]エアシャカール",
+      "title": "silent_night.log",
+      "characterName": "エアシャカール",
+      "characterId": 1036,
+      "type": "speed",
+      "rarity": "SSR",
+      "commandId": 101,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-11-30",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3567",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30326-air-shakur"
+    },
+    {
+      "id": 30327,
+      "name": "[あたたかな影を並べて]ビリーヴ",
+      "title": "あたたかな影を並べて",
+      "characterName": "ビリーヴ",
+      "characterId": 1095,
+      "type": "speed",
+      "rarity": "SSR",
+      "commandId": 101,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-11-30",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3583",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30327-believe"
     },
     {
       "id": 30259,
