@@ -53,10 +53,10 @@ ok(index.includes("20011,20012,20041,20042"),"new JP skill icon is not bundled")
 const newSkillIcon=await fs.readFile(path.join(ROOT,"assets","skill-icons","20041.png"));
 ok(newSkillIcon.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])),"new JP skill icon is not PNG");
 for(const id of [30256,30257])ok(index.includes(`${id}:`),`KR island support ${id} mapping missing`);
-ok(Number(meta.implementedUmaCards)===218,"KR 11/26 must include 218 released Uma cards");
+ok(Number(meta.implementedUmaCards)===219,"KR 12/03 must include 219 released Uma cards");
 const uma=await read("data/kr/uma_ids.json");
-ok(Array.isArray(uma.ids)&&uma.ids.length===218&&uma.count===218,"KR uma allowlist count must be 218");
-for(const id of [103103,104003,113301,111301,108802,108902])ok(uma.ids.includes(id),`released KR uma id ${id} is missing`);
+ok(Array.isArray(uma.ids)&&uma.ids.length===219&&uma.count===219,"KR uma allowlist count must be 219");
+for(const id of [103103,104003,113301,111301,108802,108902,109102])ok(uma.ids.includes(id),`released KR uma id ${id} is missing`);
 for(const id of [100903,110802,102903,107501,112102,111102])ok(!uma.ids.includes(id),`JP-only future KR uma id ${id} must remain excluded`);
 const jpRelease=await read("data/jp/verified_releases.json");
 ok(jpRelease.scope==="jp"&&jpRelease.schemaVersion===1&&index.includes("./data/jp/verified_releases.json"),"verified JP release overlay must load");
