@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-12-04",
   "supportMaxId": 30263,
   "supportSource": "카카오게임즈 2026-11-10/19 공지: 메인 스토리 SSR 판도라, 11/19 윈 바리아시옹·두라멘테, 이벤트 배포 SSR 비블로스",
   "supportSourceUrl": "https://m.ruliweb.com/news/board/320108/read/2296372",
@@ -13,13 +13,13 @@
     "id": 30241,
     "name": "[이끄는 빛] 전설을 구현한 자"
   },
-  "umaSource": "우마무스메 인벤 캐릭터 DB",
-  "umaSourceUrl": "https://uma.inven.co.kr/db/chara",
-  "implementedUmaCards": 218,
+  "umaSource": "카카오게임즈 공식 공지 및 일본 서버 원본 캐릭터 데이터",
+  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1003",
+  "implementedUmaCards": 219,
   "latestVerifiedUma": {
-    "id": 108902,
-    "name": "[잔잔한 여름의 네이비 드롭] 슈발 그랑",
-    "released": "2026-11-19"
+    "id": 109102,
+    "name": "[Éclat d'été] 비블로스",
+    "released": "2026-12-03"
   },
   "recentSupportIdFloor": 30256,
   "verifiedRecentSupportIds": [
@@ -88,6 +88,13 @@
       "releaseDate": "2026-11-19",
       "method": "스토리 이벤트",
       "sourceUrl": "https://gametora.com/umamusume/supports/30263-vivlos"
+    },
+    {
+      "kind": "character",
+      "id": 109102,
+      "name": "[Éclat d'été] 비블로스",
+      "releaseDate": "2026-12-03",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1003"
     }
   ]
 }
