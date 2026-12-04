@@ -1,53 +1,93 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
-  "checkedAt": "2026-12-01T14:57:43.405Z",
+  "updated": "2026-12-04",
+  "checkedAt": "2026-12-04T00:23:24.584Z",
   "status": "pass",
   "summary": {
-    "added": 4,
+    "added": 0,
     "removed": 0,
-    "modified": 0
+    "modified": 12
   },
   "collections": {
     "catalog": {
       "count": 572,
-      "previousCount": 568,
+      "previousCount": 572,
       "changed": true,
       "status": "pass",
       "changes": {
-        "addedCount": 4,
+        "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 0,
-        "addedIds": [
-          "10150",
-          "30325",
-          "30326",
-          "30327"
-        ],
+        "modifiedCount": 12,
+        "addedIds": [],
         "removedIds": [],
-        "modifiedIds": []
+        "modifiedIds": [
+          "10088",
+          "10089",
+          "10091",
+          "20056",
+          "20057",
+          "20058",
+          "20059",
+          "20060",
+          "30134",
+          "30135",
+          "30136",
+          "30137"
+        ]
       },
       "details": {
-        "added": [
-          {
-            "id": "10150",
-            "name": "ビリーヴ (R)"
-          },
-          {
-            "id": "30325",
-            "name": "ダンツフレーム (SSR)"
-          },
-          {
-            "id": "30326",
-            "name": "エアシャカール (SSR)"
-          },
-          {
-            "id": "30327",
-            "name": "ビリーヴ (SSR)"
-          }
-        ],
+        "added": [],
         "removed": [],
-        "modified": []
+        "modified": [
+          {
+            "id": "10088",
+            "name": "メジロラモーヌ (R)"
+          },
+          {
+            "id": "10089",
+            "name": "ジャングルポケット (R)"
+          },
+          {
+            "id": "10091",
+            "name": "カツラギエース (R)"
+          },
+          {
+            "id": "20056",
+            "name": "ジャングルポケット (SR)"
+          },
+          {
+            "id": "20057",
+            "name": "メジロドーベル (SR)"
+          },
+          {
+            "id": "20058",
+            "name": "シンボリルドルフ (SR)"
+          },
+          {
+            "id": "20059",
+            "name": "アグネスタキオン (SR)"
+          },
+          {
+            "id": "20060",
+            "name": "ヒシアケボノ (SR)"
+          },
+          {
+            "id": "30134",
+            "name": "メジロラモーヌ (SSR)"
+          },
+          {
+            "id": "30135",
+            "name": "カツラギエース (SSR)"
+          },
+          {
+            "id": "30136",
+            "name": "シンボリクリスエス (SSR)"
+          },
+          {
+            "id": "30137",
+            "name": "祖にして導く者 (SSR)"
+          }
+        ]
       }
     },
     "supports": {

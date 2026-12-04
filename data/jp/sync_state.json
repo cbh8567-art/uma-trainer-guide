@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "status": "pass",
   "snapshotReady": true,
-  "lastSuccessfulSync": "2026-12-01T14:57:43.405Z",
-  "lastAttempt": "2026-12-01T14:57:43.405Z",
+  "lastSuccessfulSync": "2026-12-04T00:23:24.584Z",
+  "lastAttempt": "2026-12-04T00:23:24.584Z",
   "activeMode": "snapshot",
   "message": "Validated snapshots promoted atomically.",
   "changeTotals": {
-    "added": 4,
+    "added": 0,
     "removed": 0,
-    "modified": 0
+    "modified": 12
   }
 }
