@@ -3,13 +3,13 @@
   "updated": "2026-12-04",
   "status": "pass",
   "snapshotReady": true,
-  "lastSuccessfulSync": "2026-12-04T00:23:24.584Z",
-  "lastAttempt": "2026-12-04T00:23:24.584Z",
+  "lastSuccessfulSync": "2026-12-04T00:23:53.246Z",
+  "lastAttempt": "2026-12-04T00:23:53.246Z",
   "activeMode": "snapshot",
   "message": "Validated snapshots promoted atomically.",
   "changeTotals": {
     "added": 0,
     "removed": 0,
-    "modified": 12
+    "modified": 0
   }
 }

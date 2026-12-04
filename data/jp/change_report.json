@@ -1,93 +1,31 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-04",
-  "checkedAt": "2026-12-04T00:23:24.584Z",
+  "checkedAt": "2026-12-04T00:23:53.246Z",
   "status": "pass",
   "summary": {
     "added": 0,
     "removed": 0,
-    "modified": 12
+    "modified": 0
   },
   "collections": {
     "catalog": {
       "count": 572,
       "previousCount": 572,
-      "changed": true,
+      "changed": false,
       "status": "pass",
       "changes": {
         "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 12,
+        "modifiedCount": 0,
         "addedIds": [],
         "removedIds": [],
-        "modifiedIds": [
-          "10088",
-          "10089",
-          "10091",
-          "20056",
-          "20057",
-          "20058",
-          "20059",
-          "20060",
-          "30134",
-          "30135",
-          "30136",
-          "30137"
-        ]
+        "modifiedIds": []
       },
       "details": {
         "added": [],
         "removed": [],
-        "modified": [
-          {
-            "id": "10088",
-            "name": "メジロラモーヌ (R)"
-          },
-          {
-            "id": "10089",
-            "name": "ジャングルポケット (R)"
-          },
-          {
-            "id": "10091",
-            "name": "カツラギエース (R)"
-          },
-          {
-            "id": "20056",
-            "name": "ジャングルポケット (SR)"
-          },
-          {
-            "id": "20057",
-            "name": "メジロドーベル (SR)"
-          },
-          {
-            "id": "20058",
-            "name": "シンボリルドルフ (SR)"
-          },
-          {
-            "id": "20059",
-            "name": "アグネスタキオン (SR)"
-          },
-          {
-            "id": "20060",
-            "name": "ヒシアケボノ (SR)"
-          },
-          {
-            "id": "30134",
-            "name": "メジロラモーヌ (SSR)"
-          },
-          {
-            "id": "30135",
-            "name": "カツラギエース (SSR)"
-          },
-          {
-            "id": "30136",
-            "name": "シンボリクリスエス (SSR)"
-          },
-          {
-            "id": "30137",
-            "name": "祖にして導く者 (SSR)"
-          }
-        ]
+        "modified": []
       }
     },
     "supports": {

@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T00:23:24.513Z",
+  "generatedAt": "2026-12-04T00:23:53.180Z",
   "event": "push",
-  "sha": "73829e3ce50b741743b9264ccae3c30147888ed6",
+  "sha": "5ed327a6b14926d62e548752a5f12f07fe7e6c90",
   "changedFiles": [
-    "data/kr/uma_ids.json"
+    "scripts/test-v6-integrity.mjs"
   ],
   "categories": {
     "app": [],
-    "pipeline": [],
-    "jpData": [],
-    "krData": [
-      "data/kr/uma_ids.json"
+    "pipeline": [
+      "scripts/test-v6-integrity.mjs"
     ],
+    "jpData": [],
+    "krData": [],
     "commonData": [],
     "other": []
   },
-  "impactLevel": "medium",
+  "impactLevel": "high",
   "fullTest": true,
   "deploySmoke": false
 }
