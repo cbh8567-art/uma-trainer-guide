@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-26",
-  "count": 218,
+  "updated": "2026-12-04",
+  "count": 219,
   "ids": [
     100101,
     100102,
@@ -188,6 +188,7 @@
     108902,
     109001,
     109101,
+    109102,
     109301,
     109401,
     109601,
@@ -222,6 +223,6 @@
     113201,
     113301
   ],
-  "source": "카카오게임즈 2026-11-10/19 공지 및 GameTora KR 출시 기록",
-  "sourceUrl": "https://m.ruliweb.com/news/board/320108/read/2296372"
+  "source": "카카오게임즈 2026-12-01 공지 및 2026-12-03 한국 서버 실제 실장",
+  "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1003"
 }
