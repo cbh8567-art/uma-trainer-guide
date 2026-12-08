@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T00:23:54.257Z",
+  "generatedAt": "2026-12-08T10:15:03.799Z",
   "status": "pass",
-  "gitSha": "5ed327a6b14926d62e548752a5f12f07fe7e6c90",
-  "event": "push",
+  "gitSha": "3cc1cc2f19dc504368f15150f4fc0ff2a823c8ad",
+  "event": "schedule",
   "sync": {
     "exitCode": 0,
     "status": "pass"
@@ -13,8 +13,8 @@
     "deploySmoke": "skipped"
   },
   "impact": {
-    "level": "high",
-    "changedCount": 1,
+    "level": "medium",
+    "changedCount": 13,
     "fullTest": true,
     "deploySmoke": false
   },
