@@ -1,47 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T10:15:02.890Z",
-  "event": "schedule",
-  "sha": "3cc1cc2f19dc504368f15150f4fc0ff2a823c8ad",
+  "generatedAt": "2026-12-09T17:21:34.627Z",
+  "event": "push",
+  "sha": "8f452dcbc18bfd1b06f21d0ab485a1f4a9aabc3a",
   "changedFiles": [
-    "data/jp/automation_report.json",
-    "data/jp/change_impact.json",
-    "data/jp/change_report.json",
-    "data/jp/entity_summary.json",
-    "data/jp/manifest.json",
-    "data/jp/review_queue.json",
-    "data/jp/source_health.json",
-    "data/jp/sync_history.json",
-    "data/jp/sync_state.json",
-    "data/jp/system_status.json",
-    "data/jp/update_meta.json",
-    "data/jp/validation_report.json",
-    "data/kr/import_candidates.json"
+    "data/jp/verified_support_details.json",
+    "index.html",
+    "scripts/test-v6-integrity.mjs"
   ],
   "categories": {
-    "app": [],
-    "pipeline": [],
+    "app": [
+      "index.html"
+    ],
+    "pipeline": [
+      "scripts/test-v6-integrity.mjs"
+    ],
     "jpData": [
-      "data/jp/automation_report.json",
-      "data/jp/change_impact.json",
-      "data/jp/change_report.json",
-      "data/jp/entity_summary.json",
-      "data/jp/manifest.json",
-      "data/jp/review_queue.json",
-      "data/jp/source_health.json",
-      "data/jp/sync_history.json",
-      "data/jp/sync_state.json",
-      "data/jp/system_status.json",
-      "data/jp/update_meta.json",
-      "data/jp/validation_report.json"
+      "data/jp/verified_support_details.json"
     ],
-    "krData": [
-      "data/kr/import_candidates.json"
-    ],
+    "krData": [],
     "commonData": [],
     "other": []
   },
-  "impactLevel": "medium",
+  "impactLevel": "high",
   "fullTest": true,
-  "deploySmoke": false
+  "deploySmoke": true
 }
