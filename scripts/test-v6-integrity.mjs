@@ -62,6 +62,37 @@ const jpRelease=await read("data/jp/verified_releases.json");
 ok(jpRelease.scope==="jp"&&jpRelease.schemaVersion===1&&index.includes("./data/jp/verified_releases.json"),"verified JP release overlay must load");
 for(const id of [102903,107501,112102,111102])ok(jpRelease.characters.some(x=>Number(x.id)===id&&x.name),"Nov JP character missing: "+id);
 for(const id of [30324,30325,30326,30327,30259,30263,30257,30260])ok(jpRelease.supports.some(x=>Number(x.id)===id&&x.rarity==="SSR"),"verified support fallback missing: "+id);
+// Runtime regression: partial/stale cache or generic upstream card names must
+// still expose the correct title and the exact rare skill choice bundles.
+const verifiedNovCards=[
+  [30325,"繋がる笑顔、ノエルの記憶",[[[203221,1],[204821,2]]]],
+  [30326,"silent_night.log",[[[202421,2],[204781,1]],[[202561,1],[204781,2]]]],
+  [30327,"あたたかな影を並べて",[[[200973,1]]]]
+];
+const context={JP_VERIFIED_SUPPORT_DETAILS:verifiedDetails,JP_VERIFIED_RELEASES:jpRelease,
+  makeSkill:m=>m&&({...m}),materializeOverrideSkill:(m,x)=>({...m.get(x.skillId),hintLevel:x.hintLevel}),
+  parseName:()=>({title:""}),koChar:name=>name,normalizeType:type=>type,
+  supportPrimaryImageUrl:()=>"",supportImageFallbacks:()=>[],norm:x=>x.toLowerCase(),katakanaToHangul:x=>x};
+const runtimeFns=["addVerifiedReleaseSupports","applyVerifiedSupportDetails","searchHay"].map(name=>{
+  const start=index.indexOf("function "+name+"(");
+  const end=name==="searchHay"?index.indexOf("\n",start):index.indexOf("\n}",start)+2;
+  return index.slice(start,end)
+});
+const api=new Function(...Object.keys(context),runtimeFns.join("\n")+"\nreturn {addVerifiedReleaseSupports,applyVerifiedSupportDetails,searchHay}")( ...Object.values(context));
+const skillMap=new Map((await read("data/jp/current/skills.json")).map(x=>[x.id,x]));
+const partiallyCached=[{id:30326,title:"",character:"エアシャカール",jpName:"エアシャカール (SSR)",supportEffects:[{name:"existing data"}]}];
+api.addVerifiedReleaseSupports(partiallyCached,skillMap);
+api.applyVerifiedSupportDetails(partiallyCached,skillMap);
+for(const [id,title,expected] of verifiedNovCards){
+  const card=partiallyCached.find(x=>x.id===id),detail=verifiedDetails.cards[String(id)];
+  ok(card.title===title&&card.jpName===jpRelease.supports.find(x=>x.id===id).name&&api.searchHay(card).includes(title),`JP support ${id} official title not searchable`);
+  ok(card.hints.length===detail.hintSkillIds.length&&card.eventSkillsAll.length===detail.eventSkillIds.length,`JP support ${id} has unresolved skills`);
+  const actual=card.rareEvents[0].choices.map(c=>c.skills.map(k=>[k.id,k.hintLevel]));
+  ok(JSON.stringify(actual)===JSON.stringify(expected)&&card.rareEvents[0].choices.every(c=>c.skills.every(k=>k.rarity===2)),`JP support ${id} rare skill branches or hint levels are wrong`);
+}
+ok(partiallyCached[0].supportEffects[0]?.name==="existing data","skills-only overlay must preserve existing support effects");
+const cacheLoader=index.slice(index.indexOf("function loadCache("),index.indexOf("function renderJpSyncStatus("));
+ok(cacheLoader.includes("addVerifiedReleaseSupports(o.catalog,skillMap)")&&cacheLoader.indexOf("addVerifiedReleaseSupports(")<cacheLoader.indexOf("applyVerifiedSupportDetails("),"old saves must seed missing cards before patching their verified details");
 ok(jpRelease.otherSupports.some(x=>Number(x.id)===20102&&x.rarity==="SR"),"SR Stay Gold release metadata missing");
 ok(index.includes("mergeVerifiedReleaseCharacters")&&index.includes("addVerifiedReleaseSupports"),"verified releases must merge into normal and cached runtime");
 const krUpcoming=await read("data/kr/upcoming.json");

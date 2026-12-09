@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-27",
+  "updated": "2026-12-09",
   "sources": {
     "cards": "https://gametora.com/ja/umamusume/supports/30322-mayano-top-gun",
     "effects": "https://xn--gck1f423k.xn--1bvt37a.tools/supports/30322",
@@ -14,7 +14,11 @@
     {"id": 204732, "name": "如才なし", "rarity": 1, "iconId": 20011, "baseSp": 180, "upperSkillId": 204731, "distances": ["mid"]},
     {"id": 204742, "name": "直感力", "rarity": 1, "iconId": 20011, "baseSp": 180, "upperSkillId": 204741, "distances": ["long"]},
     {"id": 204752, "name": "主導権", "rarity": 1, "iconId": 20011, "baseSp": 180, "upperSkillId": 204751, "distances": []},
-    {"id": 204762, "name": "死力を尽くして", "rarity": 1, "iconId": 20041, "baseSp": 180, "distances": ["long"]}
+    {"id": 204762, "name": "死力を尽くして", "rarity": 1, "iconId": 20041, "baseSp": 180, "distances": ["long"]},
+    {"id": 204781, "name": "最適解", "rarity": 2, "iconId": 20012, "baseSp": 170, "lowerSkillId": 204782, "distances": ["long"], "styles": ["sashi"]},
+    {"id": 204782, "name": "勝利の糸口", "rarity": 1, "iconId": 20011, "baseSp": 170, "upperSkillId": 204781, "distances": ["long"], "styles": ["sashi"]},
+    {"id": 204821, "name": "好循環", "rarity": 2, "iconId": 20012, "baseSp": 180, "lowerSkillId": 204822, "distances": [], "styles": ["senko"]},
+    {"id": 204822, "name": "軌道に乗って", "rarity": 1, "iconId": 20011, "baseSp": 180, "upperSkillId": 204821, "distances": [], "styles": ["senko"]}
   ],
   "cards": {
     "30322": {
@@ -83,6 +87,165 @@
           "selection": "auto",
           "note": "외출 5회차 완료 시 神速 힌트 Lv+3, 가장 낮은 연목 Lv+1. 체력과 의욕도 회복합니다.",
           "choices": [{"id": "done", "labelKr": "외출 완료", "skills": [{"skillId": 202551, "hintLevel": 3}]}]
+        }
+      ]
+    },
+    "30325": {
+      "title": "繋がる笑顔、ノエルの記憶",
+      "jpName": "[繋がる笑顔、ノエルの記憶]ダンツフレーム",
+      "sourceUrl": "https://gametora.com/ja/umamusume/supports/30325-dantsu-flame",
+      "catalogSource": "Cygames 출시 공지 / GameTora · 2026-11-30",
+      "eventSource": "GameTora 이벤트 데이터",
+      "hintSkillIds": [
+        201312,
+        201322,
+        203032,
+        203222,
+        203232,
+        203422,
+        203472,
+        204082,
+        204362,
+        204412,
+        204692,
+        204822,
+        204162
+      ],
+      "eventSkillIds": [
+        204002,
+        203221,
+        204821,
+        202472
+      ],
+      "rareEvents": [
+        {
+          "id": "verified_30325_final",
+          "labelJp": "大胆ふんわり計画",
+          "selection": "auto",
+          "note": "연속 이벤트 3회차 완료 시 획득.",
+          "choices": [
+            {
+              "id": "done",
+              "labelKr": "이벤트 완료",
+              "skills": [
+                {
+                  "skillId": 203221,
+                  "hintLevel": 1
+                },
+                {
+                  "skillId": 204821,
+                  "hintLevel": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "30326": {
+      "title": "silent_night.log",
+      "jpName": "[silent_night.log]エアシャカール",
+      "sourceUrl": "https://gametora.com/ja/umamusume/supports/30326-air-shakur",
+      "catalogSource": "Cygames 출시 공지 / GameTora · 2026-11-30",
+      "eventSource": "GameTora 이벤트 데이터",
+      "hintSkillIds": [
+        201692,
+        204293,
+        201172,
+        201182,
+        202562,
+        202592,
+        203362,
+        203562,
+        204112,
+        204132,
+        204782,
+        202422,
+        204432
+      ],
+      "eventSkillIds": [
+        203252,
+        202421,
+        204781,
+        202561,
+        200472
+      ],
+      "rareEvents": [
+        {
+          "id": "verified_30326_final",
+          "labelJp": "observerの憧憬",
+          "selection": "single",
+          "note": "연속 이벤트 3회차. 어느 선택지든 최적해를 얻고, 무아몽중과 일발필중 중 하나가 추가됩니다.",
+          "choices": [
+            {
+              "id": "messiah",
+              "labelJp": "あれは、エアメサイア？",
+              "skills": [
+                {
+                  "skillId": 202421,
+                  "hintLevel": 2
+                },
+                {
+                  "skillId": 204781,
+                  "hintLevel": 1
+                }
+              ]
+            },
+            {
+              "id": "shakur",
+              "labelJp": "あ、エアシャカールだ",
+              "skills": [
+                {
+                  "skillId": 202561,
+                  "hintLevel": 1
+                },
+                {
+                  "skillId": 204781,
+                  "hintLevel": 2
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "30327": {
+      "title": "あたたかな影を並べて",
+      "jpName": "[あたたかな影を並べて]ビリーヴ",
+      "sourceUrl": "https://gametora.com/ja/umamusume/supports/30327-believe",
+      "catalogSource": "Cygames 출시 공지 / GameTora · 2026-11-30",
+      "eventSource": "GameTora 이벤트 데이터",
+      "hintSkillIds": [
+        200962,
+        202792,
+        202802,
+        203012,
+        203922,
+        200342,
+        200652,
+        200992
+      ],
+      "eventSkillIds": [
+        200973
+      ],
+      "rareEvents": [
+        {
+          "id": "verified_30327_final",
+          "labelJp": "職人が腕を振るう時",
+          "selection": "auto",
+          "note": "연속 이벤트 3회차 완료 시 획득.",
+          "choices": [
+            {
+              "id": "done",
+              "labelKr": "이벤트 완료",
+              "skills": [
+                {
+                  "skillId": 200973,
+                  "hintLevel": 1
+                }
+              ]
+            }
+          ]
         }
       ]
     }
