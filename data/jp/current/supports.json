@@ -242,6 +242,26 @@
     "eventIds": []
   },
   {
+    "id": 30266,
+    "name": "[この先の未来で]クロノジェネシス",
+    "title": "この先の未来で",
+    "characterName": "クロノジェネシス",
+    "characterId": 1133,
+    "rarity": "SSR",
+    "commandId": 106,
+    "type": "wit",
+    "hintSkillIds": [
+      200142,
+      200482,
+      202472,
+      203052,
+      203142,
+      203232
+    ],
+    "hintLevelUpMax": 0,
+    "eventIds": []
+  },
+  {
     "id": 30267,
     "name": "[カルストンライトオ、猫です]カルストンライトオ",
     "title": "カルストンライトオ、猫です",
