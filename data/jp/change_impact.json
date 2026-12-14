@@ -1,28 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T17:21:34.627Z",
+  "generatedAt": "2026-12-14T00:16:20.553Z",
   "event": "push",
-  "sha": "8f452dcbc18bfd1b06f21d0ab485a1f4a9aabc3a",
+  "sha": "080e6572972f96a19b01468b2d75157245e401c6",
   "changedFiles": [
-    "data/jp/verified_support_details.json",
-    "index.html",
-    "scripts/test-v6-integrity.mjs"
+    "data/common/support_overrides.json"
   ],
   "categories": {
-    "app": [
-      "index.html"
-    ],
-    "pipeline": [
-      "scripts/test-v6-integrity.mjs"
-    ],
-    "jpData": [
-      "data/jp/verified_support_details.json"
-    ],
+    "app": [],
+    "pipeline": [],
+    "jpData": [],
     "krData": [],
-    "commonData": [],
+    "commonData": [
+      "data/common/support_overrides.json"
+    ],
     "other": []
   },
-  "impactLevel": "high",
+  "impactLevel": "medium",
   "fullTest": true,
-  "deploySmoke": true
+  "deploySmoke": false
 }

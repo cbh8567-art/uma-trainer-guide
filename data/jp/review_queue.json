@@ -1,9 +1,21 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
-  "generatedAt": "2026-12-09T17:21:34.680Z",
-  "openCount": 112,
+  "updated": "2026-12-14",
+  "generatedAt": "2026-12-14T00:16:20.607Z",
+  "openCount": 113,
   "items": [
+    {
+      "key": "supports:removed:30266",
+      "collection": "supports",
+      "changeType": "removed",
+      "id": "30266",
+      "name": "[この先の未来で]クロノジェネシス",
+      "priority": "critical",
+      "status": "open",
+      "firstSeenAt": "2026-12-14T00:16:20.607Z",
+      "lastSeenAt": "2026-12-14T00:16:20.607Z",
+      "note": ""
+    },
     {
       "key": "supports:removed:30321",
       "collection": "supports",

@@ -1,9 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-09",
-  "status": "pass",
-  "checkedAt": "2026-12-09T17:21:34.680Z",
-  "fatal": [],
+  "updated": "2026-12-14",
+  "status": "fatal",
+  "checkedAt": "2026-12-14T00:16:20.607Z",
+  "fatal": [
+    "supports: mass deletion guard (1/49, 2.04%)"
+  ],
   "warnings": [],
   "collections": {
     "catalog": {
@@ -35,24 +37,31 @@
       "count": 47,
       "contentSha256": "0b27bf1ca88ca90d598313352e55cad8333111a047a09ee44bf47ca7325a672e",
       "duplicateIds": [],
-      "status": "pass",
-      "previousCount": 48,
-      "removedCount": 0,
-      "removedRatio": 0,
+      "status": "fatal",
+      "previousCount": 49,
+      "removedCount": 1,
+      "removedRatio": 0.02040816326530612,
       "changes": {
         "addedCount": 0,
-        "removedCount": 0,
+        "removedCount": 1,
         "modifiedCount": 0,
         "addedIds": [],
-        "removedIds": [],
+        "removedIds": [
+          "30266"
+        ],
         "modifiedIds": []
       },
       "changeDetails": {
         "added": [],
-        "removed": [],
+        "removed": [
+          {
+            "id": "30266",
+            "name": "[この先の未来で]クロノジェネシス"
+          }
+        ],
         "modified": []
       },
-      "changed": false
+      "changed": true
     },
     "events": {
       "source": "https://raw.githubusercontent.com/Tsuyuchan-jp/umamusume-data/main/data/events.json",
@@ -156,10 +165,5 @@
     "missingEventSkillIds": [],
     "missingSupportHintSkillCount": 0,
     "missingSupportHintSkillIds": []
-  },
-  "changeTotals": {
-    "added": 0,
-    "removed": 0,
-    "modified": 0
   }
 }
