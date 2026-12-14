@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-02",
+  "updated": "2026-12-14",
   "overrides": {
     "30152": {
       "title": "All'alba vincerò!",
@@ -1343,6 +1343,32 @@
                 },
                 {
                   "skillId": 203841,
+                  "hintLevel": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "30266": {
+      "title": "この先の未来で",
+      "jpName": "[この先の未来で]クロノジェネシス",
+      "eventSource": "GameTora 이벤트 검증",
+      "eventSourceUrl": "https://gametora.com/ja/umamusume/supports/30266-chrono-genesis",
+      "rareEvents": [
+        {
+          "id": "verified_30266_final",
+          "label": "取材③：密着、からの",
+          "selection": "auto",
+          "note": "연속 이벤트 완료 시 킬러 튠 획득",
+          "choices": [
+            {
+              "id": "done",
+              "label": "획득",
+              "skills": [
+                {
+                  "skillId": 200721,
                   "hintLevel": 1
                 }
               ]
