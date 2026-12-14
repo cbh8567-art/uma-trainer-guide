@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-04",
-  "supportMaxId": 30263,
-  "supportSource": "카카오게임즈 2026-11-10/19 공지: 메인 스토리 SSR 판도라, 11/19 윈 바리아시옹·두라멘테, 이벤트 배포 SSR 비블로스",
-  "supportSourceUrl": "https://m.ruliweb.com/news/board/320108/read/2296372",
+  "updated": "2026-12-14",
+  "supportMaxId": 30266,
+  "supportSource": "카카오게임즈 2026-12-11/13 공식 공지: 픽업 SSR 스테이 골드·어드마이어 그루브 및 4.5주년 배포 SSR 크로노 제네시스",
+  "supportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
   "latestVerifiedSupport": {
-    "id": 30263,
-    "name": "[극상의 미소 발사~♪] 비블로스",
-    "released": "2026-11-19"
+    "id": 30266,
+    "name": "[앞으로의 미래에서] 크로노 제네시스",
+    "released": "2026-12-13"
   },
   "legendsGroupSupport": {
     "id": 30241,
     "name": "[이끄는 빛] 전설을 구현한 자"
   },
-  "umaSource": "카카오게임즈 공식 공지 및 일본 서버 원본 캐릭터 데이터",
-  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1003",
-  "implementedUmaCards": 219,
+  "umaSource": "카카오게임즈 2026-12-11 공식 공지 및 2026-12-13 한국 서버 실제 실장",
+  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
+  "implementedUmaCards": 220,
   "latestVerifiedUma": {
-    "id": 109102,
-    "name": "[Éclat d'été] 비블로스",
-    "released": "2026-12-03"
+    "id": 109701,
+    "name": "[진홍빛 염원의 서의] 스틸 인 러브",
+    "released": "2026-12-13"
   },
   "recentSupportIdFloor": 30256,
   "verifiedRecentSupportIds": [
@@ -30,14 +30,17 @@
     30260,
     30261,
     30262,
-    30263
+    30263,
+    30264,
+    30265,
+    30266
   ],
-  "recentSupportSourceUrl": "https://gametora.com/umamusume/gacha/history?server=ko&type=all&year=2026",
+  "recentSupportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
   "latestReleasedSupport": {
-    "id": 30263,
-    "name": "[극상의 미소 발사~♪] 비블로스",
-    "released": "2026-11-19",
-    "method": "스토리 이벤트 보상"
+    "id": 30266,
+    "name": "[앞으로의 미래에서] 크로노 제네시스",
+    "released": "2026-12-13",
+    "method": "4.5주년 로그인 보너스/기간 한정 미션"
   },
   "recentReleases": [
     {
@@ -95,6 +98,35 @@
       "name": "[Éclat d'été] 비블로스",
       "releaseDate": "2026-12-03",
       "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1003"
+    },
+    {
+      "kind": "character",
+      "id": 109701,
+      "name": "[진홍빛 염원의 서의] 스틸 인 러브",
+      "releaseDate": "2026-12-13",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012"
+    },
+    {
+      "kind": "support",
+      "id": 30264,
+      "name": "[변덕스러운 나그네별] 스테이 골드",
+      "releaseDate": "2026-12-13",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012"
+    },
+    {
+      "kind": "support",
+      "id": 30265,
+      "name": "[고요한 빙원] 어드마이어 그루브",
+      "releaseDate": "2026-12-13",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012"
+    },
+    {
+      "kind": "support",
+      "id": 30266,
+      "name": "[앞으로의 미래에서] 크로노 제네시스",
+      "releaseDate": "2026-12-13",
+      "method": "4.5주년 로그인 보너스/기간 한정 미션",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1007"
     }
   ]
 }
