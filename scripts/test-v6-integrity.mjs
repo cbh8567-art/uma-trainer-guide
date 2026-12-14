@@ -23,15 +23,19 @@ ok(index.includes("./data/jp/scenario_watch.json"),"scenario_watch loader missin
 ok(/<meta name="app-build" content="V7\.\d+(?:\.\d+)?">/.test(index),"V7.x app build marker missing");
 ok(index.includes('id="dbLoadPanel"')&&index.includes('id="dbRetryBtn"'),"DB loading/retry UI missing");
 const meta=await read("data/kr/server_meta.json");
-ok(Number(meta.supportMaxId)===30263,"KR supportMaxId must include released Vivlos 30263");
-ok(meta.recentSupportIdFloor===30256&&[30256,30257,30258,30259,30260,30261,30262,30263].every(id=>meta.verifiedRecentSupportIds?.includes(id)),"KR 11/26 recent support allowlist is incomplete");
+ok(Number(meta.supportMaxId)===30266,"KR supportMaxId must include released Chrono Genesis 30266");
+ok(meta.recentSupportIdFloor===30256&&[30256,30257,30258,30259,30260,30261,30262,30263,30264,30265,30266].every(id=>meta.verifiedRecentSupportIds?.includes(id)),"KR 12/13 recent support allowlist is incomplete");
 const supportFilterSource=index.match(/function isKoreanImplementedSupport\(card\)\{[\s\S]*?\n\}/)?.[0];
 if(supportFilterSource){
   const isKoreanImplementedSupport=new Function("KOREA_SERVER_DATA",`${supportFilterSource};return isKoreanImplementedSupport`)(meta);
-  ok([30258,30259,30260,30261,30262,30263].every(id=>isKoreanImplementedSupport({id}))&&[30264,30324,30325,30326,30327].every(id=>!isKoreanImplementedSupport({id})),"KR must include all verified releases 30258-30263 and exclude JP-future cards");
+  ok([30258,30259,30260,30261,30262,30263,30264,30265,30266].every(id=>isKoreanImplementedSupport({id}))&&[30267,30324,30325,30326,30327].every(id=>!isKoreanImplementedSupport({id})),"KR must include all verified releases through 30266 and exclude JP-future cards");
 }else errors.push("KR support filter is missing");
 const jpSupports=await read("data/jp/current/supports.json");
 const verifiedDetails=await read("data/jp/verified_support_details.json");
+const supportOverrides=await read("data/common/support_overrides.json");
+const chronoSupport=jpSupports.find(item=>Number(item.id)===30266);
+ok(Boolean(chronoSupport)&&chronoSupport.name==="[この先の未来で]クロノジェネシス"&&chronoSupport.type==="wit"&&[200142,200482,202472,203052,203142,203232].every(id=>chronoSupport.hintSkillIds.includes(id)),"KR 4.5th anniversary Chrono Genesis support data is incomplete");
+ok(supportOverrides.overrides?.["30266"]?.rareEvents?.[0]?.choices?.[0]?.skills?.some(skill=>Number(skill.skillId)===200721),"Chrono Genesis Killer Tune event reward is missing");
 ok(index.includes("applyVerifiedSupportDetails(cards,skillMap)"),"verified JP card details must be applied during sync");
 ok(index.includes("applyVerifiedSupportDetails(normalizeCachedCatalog"),"verified JP card details must be applied to saved data");
 ok(index.includes("goshikiPerformanceGrid"),"Goshiki in-game performance icons are missing from the guide");
@@ -53,10 +57,10 @@ ok(index.includes("20011,20012,20041,20042"),"new JP skill icon is not bundled")
 const newSkillIcon=await fs.readFile(path.join(ROOT,"assets","skill-icons","20041.png"));
 ok(newSkillIcon.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10])),"new JP skill icon is not PNG");
 for(const id of [30256,30257])ok(index.includes(`${id}:`),`KR island support ${id} mapping missing`);
-ok(Number(meta.implementedUmaCards)===219,"KR 12/03 must include 219 released Uma cards");
+ok(Number(meta.implementedUmaCards)===220,"KR 12/13 must include 220 released Uma cards");
 const uma=await read("data/kr/uma_ids.json");
-ok(Array.isArray(uma.ids)&&uma.ids.length===219&&uma.count===219,"KR uma allowlist count must be 219");
-for(const id of [103103,104003,113301,111301,108802,108902,109102])ok(uma.ids.includes(id),`released KR uma id ${id} is missing`);
+ok(Array.isArray(uma.ids)&&uma.ids.length===220&&uma.count===220,"KR uma allowlist count must be 220");
+for(const id of [103103,104003,113301,111301,108802,108902,109102,109701])ok(uma.ids.includes(id),`released KR uma id ${id} is missing`);
 for(const id of [100903,110802,102903,107501,112102,111102])ok(!uma.ids.includes(id),`JP-only future KR uma id ${id} must remain excluded`);
 const jpRelease=await read("data/jp/verified_releases.json");
 ok(jpRelease.scope==="jp"&&jpRelease.schemaVersion===1&&index.includes("./data/jp/verified_releases.json"),"verified JP release overlay must load");
