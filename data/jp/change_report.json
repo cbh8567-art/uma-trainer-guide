@@ -1,31 +1,48 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
-  "checkedAt": "2026-12-14T00:16:20.607Z",
+  "updated": "2026-12-15",
+  "checkedAt": "2026-12-15T18:52:32.646Z",
   "status": "fatal",
   "summary": {
     "added": 0,
     "removed": 1,
-    "modified": 0
+    "modified": 3
   },
   "collections": {
     "catalog": {
       "count": 572,
       "previousCount": 572,
-      "changed": false,
+      "changed": true,
       "status": "pass",
       "changes": {
         "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 0,
+        "modifiedCount": 3,
         "addedIds": [],
         "removedIds": [],
-        "modifiedIds": []
+        "modifiedIds": [
+          "30170",
+          "30225",
+          "30228"
+        ]
       },
       "details": {
         "added": [],
         "removed": [],
-        "modified": []
+        "modified": [
+          {
+            "id": "30170",
+            "name": "キングヘイロー (SSR)"
+          },
+          {
+            "id": "30225",
+            "name": "マチカネフクキタル (SSR)"
+          },
+          {
+            "id": "30228",
+            "name": "シンボリクリスエス (SSR)"
+          }
+        ]
       }
     },
     "supports": {

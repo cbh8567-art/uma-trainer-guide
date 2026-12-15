@@ -1,8 +1,112 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "limit": 20,
   "runs": [
+    {
+      "checkedAt": "2026-12-15T18:52:32.646Z",
+      "status": "fatal",
+      "activeMode": "snapshot",
+      "message": "Validation failed. Existing current snapshots were kept.",
+      "collections": {
+        "catalog": {
+          "count": 572,
+          "previousCount": 572,
+          "removedCount": 0,
+          "changed": true,
+          "status": "pass",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 0,
+            "modifiedCount": 3,
+            "addedIds": [],
+            "removedIds": [],
+            "modifiedIds": [
+              "30170",
+              "30225",
+              "30228"
+            ]
+          }
+        },
+        "supports": {
+          "count": 47,
+          "previousCount": 49,
+          "removedCount": 1,
+          "changed": true,
+          "status": "fatal",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 1,
+            "modifiedCount": 0,
+            "addedIds": [],
+            "removedIds": [
+              "30266"
+            ],
+            "modifiedIds": []
+          }
+        },
+        "events": {
+          "count": 133,
+          "previousCount": 136,
+          "removedCount": 0,
+          "changed": false,
+          "status": "pass",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 0,
+            "modifiedCount": 0,
+            "addedIds": [],
+            "removedIds": [],
+            "modifiedIds": []
+          }
+        },
+        "skills": {
+          "count": 2223,
+          "previousCount": 2223,
+          "removedCount": 0,
+          "changed": false,
+          "status": "pass",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 0,
+            "modifiedCount": 0,
+            "addedIds": [],
+            "removedIds": [],
+            "modifiedIds": []
+          }
+        },
+        "characters": {
+          "count": 272,
+          "previousCount": 272,
+          "removedCount": 0,
+          "changed": false,
+          "status": "pass",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 0,
+            "modifiedCount": 0,
+            "addedIds": [],
+            "removedIds": [],
+            "modifiedIds": []
+          }
+        },
+        "courses": {
+          "count": 140,
+          "previousCount": 140,
+          "removedCount": 0,
+          "changed": false,
+          "status": "pass",
+          "changes": {
+            "addedCount": 0,
+            "removedCount": 0,
+            "modifiedCount": 0,
+            "addedIds": [],
+            "removedIds": [],
+            "modifiedIds": []
+          }
+        }
+      }
+    },
     {
       "checkedAt": "2026-12-14T00:16:20.607Z",
       "status": "fatal",
@@ -1816,104 +1920,6 @@
               "30132",
               "30133"
             ]
-          }
-        },
-        "supports": {
-          "count": 47,
-          "previousCount": 48,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
-          }
-        },
-        "events": {
-          "count": 133,
-          "previousCount": 136,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
-          }
-        },
-        "skills": {
-          "count": 2223,
-          "previousCount": 2223,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
-          }
-        },
-        "characters": {
-          "count": 272,
-          "previousCount": 272,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
-          }
-        },
-        "courses": {
-          "count": 140,
-          "previousCount": 140,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
-          }
-        }
-      }
-    },
-    {
-      "checkedAt": "2026-11-04T01:05:18.074Z",
-      "status": "pass",
-      "activeMode": "snapshot",
-      "message": "Validated snapshots promoted atomically.",
-      "collections": {
-        "catalog": {
-          "count": 566,
-          "previousCount": 566,
-          "removedCount": 0,
-          "changed": false,
-          "status": "pass",
-          "changes": {
-            "addedCount": 0,
-            "removedCount": 0,
-            "modifiedCount": 0,
-            "addedIds": [],
-            "removedIds": [],
-            "modifiedIds": []
           }
         },
         "supports": {

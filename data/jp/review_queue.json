@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
-  "generatedAt": "2026-12-14T00:16:20.607Z",
-  "openCount": 113,
+  "updated": "2026-12-15",
+  "generatedAt": "2026-12-15T18:52:32.646Z",
+  "openCount": 116,
   "items": [
     {
       "key": "supports:removed:30266",
@@ -13,7 +13,7 @@
       "priority": "critical",
       "status": "open",
       "firstSeenAt": "2026-12-14T00:16:20.607Z",
-      "lastSeenAt": "2026-12-14T00:16:20.607Z",
+      "lastSeenAt": "2026-12-15T18:52:32.646Z",
       "note": ""
     },
     {
@@ -62,6 +62,42 @@
       "status": "open",
       "firstSeenAt": "2026-10-02T00:37:28.902Z",
       "lastSeenAt": "2026-10-02T00:37:28.902Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:modified:30170",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30170",
+      "name": "キングヘイロー (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:modified:30225",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30225",
+      "name": "マチカネフクキタル (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:modified:30228",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30228",
+      "name": "シンボリクリスエス (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-15T18:52:32.646Z",
       "note": ""
     },
     {

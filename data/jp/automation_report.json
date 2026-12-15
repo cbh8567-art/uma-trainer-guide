@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T00:16:21.597Z",
+  "generatedAt": "2026-12-15T18:52:34.593Z",
   "status": "failure",
-  "gitSha": "080e6572972f96a19b01468b2d75157245e401c6",
-  "event": "push",
+  "gitSha": "322dba4d60c7ea0ebba0e2a98840a00367d47bad",
+  "event": "schedule",
   "sync": {
     "exitCode": 2,
     "status": "fatal"
@@ -14,7 +14,7 @@
   },
   "impact": {
     "level": "medium",
-    "changedCount": 1,
+    "changedCount": 12,
     "fullTest": true,
     "deploySmoke": false
   },

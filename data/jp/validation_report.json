@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "status": "fatal",
-  "checkedAt": "2026-12-14T00:16:20.607Z",
+  "checkedAt": "2026-12-15T18:52:32.646Z",
   "fatal": [
     "supports: mass deletion guard (1/49, 2.04%)"
   ],
@@ -11,7 +11,7 @@
     "catalog": {
       "source": "https://raw.githubusercontent.com/daftuyda/UmaTools/main/public/assets/support_hints.json",
       "count": 572,
-      "contentSha256": "d733aa3167a247d3575647cd17d6476aaa7f844c36d245a6afa38f024b119a08",
+      "contentSha256": "9841e8ea795150ee1ad3c60878e031cde83c94b5a42511e8db92493bcf09d44f",
       "duplicateIds": [],
       "status": "pass",
       "previousCount": 572,
@@ -20,17 +20,34 @@
       "changes": {
         "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 0,
+        "modifiedCount": 3,
         "addedIds": [],
         "removedIds": [],
-        "modifiedIds": []
+        "modifiedIds": [
+          "30170",
+          "30225",
+          "30228"
+        ]
       },
       "changeDetails": {
         "added": [],
         "removed": [],
-        "modified": []
+        "modified": [
+          {
+            "id": "30170",
+            "name": "キングヘイロー (SSR)"
+          },
+          {
+            "id": "30225",
+            "name": "マチカネフクキタル (SSR)"
+          },
+          {
+            "id": "30228",
+            "name": "シンボリクリスエス (SSR)"
+          }
+        ]
       },
-      "changed": false
+      "changed": true
     },
     "supports": {
       "source": "https://raw.githubusercontent.com/Tsuyuchan-jp/umamusume-data/main/data/supports.json",

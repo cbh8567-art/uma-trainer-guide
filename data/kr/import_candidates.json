@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
-  "generatedAt": "2026-12-14T00:16:20.607Z",
+  "updated": "2026-12-15",
+  "generatedAt": "2026-12-15T18:52:32.646Z",
   "status": "blocked",
   "characters": [],
   "supports": [],
-  "supportMaxId": 30263,
+  "supportMaxId": 30266,
   "notes": [
     "JP changes never auto-promote to KR.",
     "Character candidates are checked against KR uma allowlist.",
