@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-19",
   "overrides": {
     "30152": {
       "title": "All'alba vincerò!",
@@ -1443,6 +1443,32 @@
                 },
                 {
                   "skillId": 203761,
+                  "hintLevel": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "30269": {
+      "title": "今日が楽しかったから、",
+      "jpName": "[今日が楽しかったから、]ダンツフレーム",
+      "eventSource": "U-tools 이벤트 검증",
+      "eventSourceUrl": "https://xn--gck1f423k.xn--1bvt37a.tools/supports/30269/event",
+      "rareEvents": [
+        {
+          "id": "verified_30269_final",
+          "label": "今日も明日も一緒にゆっくり",
+          "selection": "auto",
+          "note": "연속 이벤트 완료 시 결사의 각오 획득",
+          "choices": [
+            {
+              "id": "done",
+              "label": "획득",
+              "skills": [
+                {
+                  "skillId": 201701,
                   "hintLevel": 1
                 }
               ]
