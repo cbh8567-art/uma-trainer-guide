@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:52:34.593Z",
+  "generatedAt": "2026-12-19T00:14:48.336Z",
   "status": "failure",
-  "gitSha": "322dba4d60c7ea0ebba0e2a98840a00367d47bad",
-  "event": "schedule",
+  "gitSha": "eb359362203a10297cd4d2b5da4adbca5d353cf2",
+  "event": "push",
   "sync": {
     "exitCode": 2,
     "status": "fatal"
@@ -14,14 +14,14 @@
   },
   "impact": {
     "level": "medium",
-    "changedCount": 12,
+    "changedCount": 1,
     "fullTest": true,
     "deploySmoke": false
   },
   "sourceHealth": "pass",
   "failures": [
     "JP sync exit code 2",
-    "supports: mass deletion guard (1/49, 2.04%)"
+    "supports: mass deletion guard (3/51, 5.88%)"
   ],
   "warnings": [],
   "failedSources": []

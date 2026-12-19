@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "status": "fatal",
   "snapshotReady": true,
   "lastSuccessfulSync": "2026-12-09T17:21:34.680Z",
-  "lastAttempt": "2026-12-15T18:52:32.646Z",
+  "lastAttempt": "2026-12-19T00:14:47.088Z",
   "activeMode": "snapshot",
   "message": "Validation failed. Existing current snapshots were kept."
 }

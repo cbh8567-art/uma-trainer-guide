@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
+  "updated": "2026-12-19",
   "status": "fatal",
-  "checkedAt": "2026-12-15T18:52:32.646Z",
+  "checkedAt": "2026-12-19T00:14:47.088Z",
   "fatal": [
-    "supports: mass deletion guard (1/49, 2.04%)"
+    "supports: mass deletion guard (3/51, 5.88%)"
   ],
   "warnings": [],
   "collections": {
@@ -55,16 +55,18 @@
       "contentSha256": "0b27bf1ca88ca90d598313352e55cad8333111a047a09ee44bf47ca7325a672e",
       "duplicateIds": [],
       "status": "fatal",
-      "previousCount": 49,
-      "removedCount": 1,
-      "removedRatio": 0.02040816326530612,
+      "previousCount": 51,
+      "removedCount": 3,
+      "removedRatio": 0.058823529411764705,
       "changes": {
         "addedCount": 0,
-        "removedCount": 1,
+        "removedCount": 3,
         "modifiedCount": 0,
         "addedIds": [],
         "removedIds": [
-          "30266"
+          "30266",
+          "30268",
+          "30269"
         ],
         "modifiedIds": []
       },
@@ -74,6 +76,14 @@
           {
             "id": "30266",
             "name": "[この先の未来で]クロノジェネシス"
+          },
+          {
+            "id": "30268",
+            "name": "[今宵、我が君のために]デュランダル"
+          },
+          {
+            "id": "30269",
+            "name": "[今日が楽しかったから、]ダンツフレーム"
           }
         ],
         "modified": []

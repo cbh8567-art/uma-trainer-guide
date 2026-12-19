@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-15",
-  "generatedAt": "2026-12-15T18:52:32.646Z",
-  "openCount": 116,
+  "updated": "2026-12-19",
+  "generatedAt": "2026-12-19T00:14:47.088Z",
+  "openCount": 118,
   "items": [
     {
       "key": "supports:removed:30266",
@@ -13,7 +13,31 @@
       "priority": "critical",
       "status": "open",
       "firstSeenAt": "2026-12-14T00:16:20.607Z",
-      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
+      "note": ""
+    },
+    {
+      "key": "supports:removed:30268",
+      "collection": "supports",
+      "changeType": "removed",
+      "id": "30268",
+      "name": "[今宵、我が君のために]デュランダル",
+      "priority": "critical",
+      "status": "open",
+      "firstSeenAt": "2026-12-19T00:14:47.088Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
+      "note": ""
+    },
+    {
+      "key": "supports:removed:30269",
+      "collection": "supports",
+      "changeType": "removed",
+      "id": "30269",
+      "name": "[今日が楽しかったから、]ダンツフレーム",
+      "priority": "critical",
+      "status": "open",
+      "firstSeenAt": "2026-12-19T00:14:47.088Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
       "note": ""
     },
     {
@@ -73,7 +97,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
       "note": ""
     },
     {
@@ -85,7 +109,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
       "note": ""
     },
     {
@@ -97,7 +121,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-15T18:52:32.646Z",
+      "lastSeenAt": "2026-12-19T00:14:47.088Z",
       "note": ""
     },
     {
