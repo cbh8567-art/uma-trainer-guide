@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-14",
-  "supportMaxId": 30266,
-  "supportSource": "카카오게임즈 2026-12-11/13 공식 공지: 픽업 SSR 스테이 골드·어드마이어 그루브 및 4.5주년 배포 SSR 크로노 제네시스",
-  "supportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
+  "updated": "2026-12-19",
+  "supportMaxId": 30269,
+  "supportSource": "카카오게임즈 2026-12-18 공식 공지 및 한국 서버 실제 실장: SSR 칼스톤 라이트 오·뒤랑달, 이벤트 보상 SSR 단츠 플레임",
+  "supportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
   "latestVerifiedSupport": {
-    "id": 30266,
-    "name": "[앞으로의 미래에서] 크로노 제네시스",
-    "released": "2026-12-13"
+    "id": 30269,
+    "name": "단츠 플레임 이벤트 SSR",
+    "released": "2026-12-18"
   },
   "legendsGroupSupport": {
     "id": 30241,
     "name": "[이끄는 빛] 전설을 구현한 자"
   },
-  "umaSource": "카카오게임즈 2026-12-11 공식 공지 및 2026-12-13 한국 서버 실제 실장",
-  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
-  "implementedUmaCards": 220,
+  "umaSource": "카카오게임즈 2026-12-18 공식 공지 및 한국 서버 실제 실장",
+  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
+  "implementedUmaCards": 222,
   "latestVerifiedUma": {
-    "id": 109701,
-    "name": "[진홍빛 염원의 서의] 스틸 인 러브",
-    "released": "2026-12-13"
+    "id": 110602,
+    "name": "히시 미라클(신규 의상)",
+    "released": "2026-12-18"
   },
   "recentSupportIdFloor": 30256,
   "verifiedRecentSupportIds": [
@@ -33,14 +33,17 @@
     30263,
     30264,
     30265,
-    30266
+    30266,
+    30267,
+    30268,
+    30269
   ],
-  "recentSupportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1012",
+  "recentSupportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
   "latestReleasedSupport": {
-    "id": 30266,
-    "name": "[앞으로의 미래에서] 크로노 제네시스",
-    "released": "2026-12-13",
-    "method": "4.5주년 로그인 보너스/기간 한정 미션"
+    "id": 30269,
+    "name": "단츠 플레임 이벤트 SSR",
+    "released": "2026-12-18",
+    "method": "스토리 이벤트 「말・마음・울려라」 보상"
   },
   "recentReleases": [
     {
@@ -127,6 +130,42 @@
       "releaseDate": "2026-12-13",
       "method": "4.5주년 로그인 보너스/기간 한정 미션",
       "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1007"
+    },
+    {
+      "kind": "character",
+      "id": 109302,
+      "name": "케이에스 미라클(신규 의상)",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016"
+    },
+    {
+      "kind": "character",
+      "id": 110602,
+      "name": "히시 미라클(신규 의상)",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016"
+    },
+    {
+      "kind": "support",
+      "id": 30267,
+      "name": "칼스톤 라이트 오 SSR",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016"
+    },
+    {
+      "kind": "support",
+      "id": 30268,
+      "name": "뒤랑달 SSR",
+      "releaseDate": "2026-12-18",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016"
+    },
+    {
+      "kind": "support",
+      "id": 30269,
+      "name": "단츠 플레임 이벤트 SSR",
+      "releaseDate": "2026-12-18",
+      "method": "스토리 이벤트 「말・마음・울려라」 보상",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1019"
     }
   ]
 }
