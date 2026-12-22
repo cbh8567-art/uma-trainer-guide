@@ -22,6 +22,10 @@ ok(index.includes("./data/jp/system_status.json"),"system_status loader missing"
 ok(index.includes("./data/jp/scenario_watch.json"),"scenario_watch loader missing");
 ok(/<meta name="app-build" content="V7\.\d+(?:\.\d+)?">/.test(index),"V7.x app build marker missing");
 ok(index.includes('id="dbLoadPanel"')&&index.includes('id="dbRetryBtn"'),"DB loading/retry UI missing");
+const upcoming=await read("data/kr/upcoming.json");
+const krClassic=upcoming.races?.find(item=>item.id==="kr_cm_2027_01_classic");
+ok(Boolean(krClassic)&&krClassic.date==="2027-01-11 12:00~2027-01-17 11:59"&&krClassic.place==="京都"&&krClassic.meters===2000&&krClassic.course==="inner"&&krClassic.season==="autumn"&&krClassic.weather==="sunny"&&krClassic.condition==="good","KR Jan 2027 Champions Meeting CLASSIC data is incomplete");
+ok(upcoming.nextChampionsMeeting?.id==="kr_cm_2027_01_classic"&&upcoming.nextChampionsMeeting?.officialUrl?.includes("articles/57861"),"KR next Champions Meeting pointer or official source is stale");
 const meta=await read("data/kr/server_meta.json");
 ok(Number(meta.supportMaxId)===30269,"KR supportMaxId must include released Dantsu Flame 30269");
 ok(meta.recentSupportIdFloor===30256&&[30256,30257,30258,30259,30260,30261,30262,30263,30264,30265,30266,30267,30268,30269].every(id=>meta.verifiedRecentSupportIds?.includes(id)),"KR 12/18 recent support allowlist is incomplete");
