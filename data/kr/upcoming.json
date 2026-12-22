@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 5,
-  "updated": "2026-11-26",
-  "source": "카카오게임즈 2026-12 리그 오브 히어로스 개최 정보",
-  "sourceUrl": "https://kakaogames.oqupie.com/portals/1576/articles/65213",
+  "version": 6,
+  "updated": "2026-12-22",
+  "source": "카카오게임즈 2026-12-22 챔피언스 미팅 「CLASSIC」 개최 정보",
+  "sourceUrl": "https://kakaogames.oqupie.com/portals/1576/articles/57861",
   "races": [
     {
       "id": "kr_loh_2026_12_long",
-      "status": "예정",
+      "status": "종료",
       "date": "2026-12-04 12:00~2026-12-13 11:59",
       "event": "リーグ オブ ヒーローズ",
       "eventKr": "리그 오브 히어로스 LONG",
@@ -37,7 +37,7 @@
     {
       "id": "kr_cm_2027_01_classic",
       "status": "예정",
-      "date": "2027-01-11~ (종료일 추후 확인)",
+      "date": "2027-01-11 12:00~2027-01-17 11:59",
       "event": "チャンピオンズミーティング CLASSIC",
       "eventKr": "챔피언스 미팅 CLASSIC",
       "place": "京都",
@@ -59,8 +59,14 @@
         "良バ場○",
         "根幹距離○"
       ],
-      "source": "카카오게임즈 2026-11 레이스 일정 예고",
-      "sourceUrl": "https://m.ruliweb.com/news/board/320108/read/2296372"
+      "source": "카카오게임즈 챔피언스 미팅 「CLASSIC」 개최 정보",
+      "sourceUrl": "https://kakaogames.oqupie.com/portals/1576/articles/57861",
+      "selectionPeriod": "2027-01-08 12:00~2027-01-15 11:59",
+      "round1": "2027-01-11 12:00~2027-01-13 11:59",
+      "round2": "2027-01-13 12:00~2027-01-15 11:59",
+      "finalRegistration": "2027-01-15 12:00~23:59",
+      "finalMatching": "2027-01-16 00:00~11:59",
+      "finalRace": "2027-01-16 12:00~2027-01-17 11:59"
     },
     {
       "id": "kr_cm_2026_11_classic",
@@ -118,20 +124,20 @@
     }
   ],
   "nextChampionsMeeting": {
-    "id": "kr_loh_2026_12_long",
-    "name": "리그 오브 히어로스 LONG",
-    "date": "2026-12-04 12:00~2026-12-13 11:59",
+    "id": "kr_cm_2027_01_classic",
+    "name": "챔피언스 미팅 CLASSIC",
+    "date": "2027-01-11 12:00~2027-01-17 11:59",
     "ground": "turf",
-    "distance": "long",
-    "placeKr": "삿포로",
-    "meters": 2600,
-    "direction": "우회전",
-    "season": "여름",
-    "weather": "랜덤",
-    "condition": "랜덤",
+    "distance": "mid",
+    "placeKr": "교토",
+    "meters": 2000,
+    "direction": "우회전·내측",
+    "season": "가을",
+    "weather": "맑음",
+    "condition": "양호",
     "time": "낮",
     "officialSource": "카카오게임즈",
-    "officialUrl": "https://kakaogames.oqupie.com/portals/1576/articles/65213",
-    "jpReference": "동일 코스 JP 기존 LOH 자료 참고"
+    "officialUrl": "https://kakaogames.oqupie.com/portals/1576/articles/57861",
+    "jpReference": "동일 조건 일본 서버 제40회 챔피언스 미팅 자료 참고"
   }
 }
