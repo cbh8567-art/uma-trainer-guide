@@ -1,27 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T05:55:36.792Z",
+  "generatedAt": "2026-12-23T00:12:03.341Z",
   "status": "failure",
-  "gitSha": "c0ec64dd139adeb90eb345f654a8caa05c4dd5da",
-  "event": "schedule",
+  "gitSha": "65c50c9f30fa47bf2ee270616155ab4520a06c2c",
+  "event": "push",
   "sync": {
     "exitCode": 2,
     "status": "fatal"
   },
   "tests": {
-    "integrity": "failure",
+    "integrity": "success",
     "deploySmoke": "skipped"
   },
   "impact": {
-    "level": "medium",
-    "changedCount": 12,
+    "level": "high",
+    "changedCount": 1,
     "fullTest": true,
     "deploySmoke": false
   },
   "sourceHealth": "pass",
   "failures": [
     "JP sync exit code 2",
-    "Integrity test failed",
     "supports: mass deletion guard (3/51, 5.88%)"
   ],
   "warnings": [],
