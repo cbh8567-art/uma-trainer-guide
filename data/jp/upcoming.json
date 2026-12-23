@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "version": 4,
-  "updated": "2026-11-26",
-  "source": "Cygames 2026-11-22 official LOH and verified race announcements",
-  "sourceUrl": "https://umamusume.jp/news/detail?id=3545",
+  "version": 5,
+  "updated": "2026-12-23",
+  "source": "Cygames 2026-12-22 official January-May race event schedule",
+  "sourceUrl": "https://umamusume.jp/news/detail?id=3604",
   "races": [
     {
       "id": "loh_2026_11_long",
-      "status": "진행 중",
+      "status": "종료",
       "date": "2026-11-22 12:00~2026-12-01 11:59",
       "event": "リーグ オブ ヒーローズ",
       "eventKr": "리그 오브 히어로즈",
@@ -112,7 +112,7 @@
     {
       "id": "cm_2026_12_long",
       "status": "예정",
-      "date": "2026-12 하순",
+      "date": "2027-01-26~",
       "event": "チャンピオンズミーティング LONG",
       "eventKr": "챔피언스 미팅 LONG",
       "place": "中山",
@@ -134,13 +134,14 @@
         "非根幹距離○"
       ],
       "course": "inner",
-      "source": "Cygames 2026-09-30 / GameWith 2026-11-15",
-      "sourceUrl": "https://gamewith.jp/uma-musume/article/show/578925"
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604",
+      "rescheduledFrom": "2026-12-21"
     },
     {
       "id": "cm_2027_01_classic",
       "status": "예정",
-      "date": "2027-01 하순",
+      "date": "2027-01-07~",
       "event": "チャンピオンズミーティング CLASSIC",
       "eventKr": "챔피언스 미팅 CLASSIC",
       "place": "東京",
@@ -161,26 +162,34 @@
         "良バ場○",
         "根幹距離○"
       ],
-      "source": "Game8 ぱかライブTV' #8 / GameWith 2026-11-16",
-      "sourceUrl": "https://gamewith.jp/uma-musume/article/show/586061"
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604"
     },
     {
       "id": "loh_2027_02_dirt",
       "status": "예정",
-      "date": "2027-02 중순",
+      "date": "2027-02-17~",
       "event": "リーグ オブ ヒーローズ",
       "eventKr": "리그 오브 히어로즈",
-      "place": "",
-      "placeKr": "미정",
+      "place": "船橋",
+      "placeKr": "후나바시",
       "ground": "dirt",
       "distance": "mid",
-      "meters": null,
-      "turn": "",
-      "season": "",
-      "weather": "",
-      "condition": "",
-      "time": "",
-      "greenSkills": []
+      "meters": 2400,
+      "turn": "left",
+      "season": "winter",
+      "weather": "random",
+      "condition": "random",
+      "time": "day",
+      "greenSkills": [
+        "船橋レース場○",
+        "左回り○",
+        "冬ウマ娘○",
+        "根幹距離○"
+      ],
+      "course": "",
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604"
     },
     {
       "id": "cm_2027_03_mile",
@@ -200,8 +209,8 @@
       "time": "",
       "greenSkills": [],
       "specialRule": "디버프 스킬 발동 불가(공식 규칙의 예외 스킬 존재)",
-      "source": "Cygames 2026-09-30",
-      "sourceUrl": "https://umamusume.jp/news/detail?id=3483"
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604"
     },
     {
       "id": "cm_2027_04_classic",
@@ -220,8 +229,33 @@
       "condition": "",
       "time": "",
       "greenSkills": [],
-      "source": "Game8 ぱかライブTV' #8 2026-10-24",
-      "sourceUrl": "https://game8.jp/umamusume/836271"
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604"
+    },
+    {
+      "id": "loh_2027_05_long",
+      "status": "예정",
+      "date": "2027-05 하순",
+      "event": "リーグ オブ ヒーローズ",
+      "eventKr": "리그 오브 히어로즈",
+      "place": "",
+      "placeKr": "미정",
+      "ground": "turf",
+      "distance": "long",
+      "meters": null,
+      "turn": "",
+      "season": "",
+      "weather": "",
+      "condition": "",
+      "time": "",
+      "greenSkills": [],
+      "source": "Cygames official schedule, 2026-12-22",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3604"
     }
-  ]
+  ],
+  "nextRaceEvent": {
+    "id": "cm_2027_01_classic",
+    "date": "2027-01-07~",
+    "officialUrl": "https://umamusume.jp/news/detail?id=3604"
+  }
 }
