@@ -10,6 +10,8 @@ on:
       - "scripts/**"
       - ".github/workflows/sync-jp-data.yml"
       - "data/common/**"
+      - "data/jp/sync_policy.json"
+      - "data/jp/verified_releases.json"
       - "data/kr/server_meta.json"
       - "data/kr/uma_ids.json"
   schedule:
