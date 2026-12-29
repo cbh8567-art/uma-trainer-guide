@@ -426,6 +426,9 @@ jobs:
                       const newCardsReady=!!mayano&&!!azuma&&mayano.supportEffects?.length>=14&&azuma.supportEffects?.length>=12&&
                         mayano.rareEvents?.[0]?.choices?.length===6&&azuma.rareEvents?.[0]?.choices?.[0]?.skills?.some(s=>s.id===202551)&&
                         mayano.image?.includes('assets/supports/30322.png')&&azuma.image?.includes('assets/supports/30323.png');
+                      const newYearIds=[30329,30330,30331],newYearCards=newYearIds.map(cardById);
+                      const newYearCardsReady=newYearCards.every((c,i)=>c&&isSupportVisibleForServer(c)&&
+                        c.hints?.length>=[15,10,10][i]&&c.image?.includes('/supports/full/small/'+newYearIds[i]+'.png'));
                       const pinkSkills=SCENARIOS.goshiki.evolutions||[];
                       const oldDone=JSON.parse(JSON.stringify(state.eventDone||{}));
                       state.eventDone={...state.eventDone,
@@ -443,16 +446,17 @@ jobs:
                       const jpSaved=state.serverProfiles.jp?.scenario==='goshiki';
                       setAppServer('kr');
                       const krBlocked=!!option&&option.disabled&&option.hidden&&state.scenario==='island';
+                      const krNewYearBlocked=newYearCards.every(c=>c&&!isSupportVisibleForServer(c));
                       const panel=document.getElementById('scenarioPlanPanel');
                       state.trainingActive=true;renderScenarioPlan();document.body.classList.add('trainingMode');
                       const islandGuideVisible=getComputedStyle(panel).display!=='none';
                       document.body.classList.remove('trainingMode');state.trainingActive=false;
                       setAppServer('jp');
-                      return {jpAllowed,jpSaved,krBlocked,islandGuideVisible,scenario:state.scenario,newCardsReady,
+                      return {jpAllowed,jpSaved,krBlocked,krNewYearBlocked,islandGuideVisible,scenario:state.scenario,newCardsReady,newYearCardsReady,
                         hasOfficial:text.includes('공식 시나리오 페이지'),hasSystem:text.includes('연목 게이지와 연습'),
                         hasUpdatedGuide:text.includes('출시 후 확인된 공략'),hasRunGuide:text.includes('육성 중 공략')&&text.includes('서포트 종류')&&text.includes('다섯 연목 모두 Lv 6+'),phasesReady,performanceIcons,teachingIconsReady,pinkConditionsReady,pinkUiReady};
                   """)
-                  if not all(jp_verify.get(k) for k in ["jpAllowed","jpSaved","krBlocked","islandGuideVisible","hasOfficial","hasSystem","hasUpdatedGuide","hasRunGuide","newCardsReady","phasesReady","teachingIconsReady","pinkConditionsReady","pinkUiReady"]) or jp_verify.get("scenario") != "goshiki" or jp_verify.get("performanceIcons") != 5:
+                  if not all(jp_verify.get(k) for k in ["jpAllowed","jpSaved","krBlocked","krNewYearBlocked","islandGuideVisible","hasOfficial","hasSystem","hasUpdatedGuide","hasRunGuide","newCardsReady","newYearCardsReady","phasesReady","teachingIconsReady","pinkConditionsReady","pinkUiReady"]) or jp_verify.get("scenario") != "goshiki" or jp_verify.get("performanceIcons") != 5:
                       raise RuntimeError("JP Goshiki / KR island guide smoke failed: "+str(jp_verify))
                   print("JP GOSHIKI V7.80 SERVER / OFFICIAL GUIDE / KR ISLAND VISIBILITY PASS:",jp_verify)
 
