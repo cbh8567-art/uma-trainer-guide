@@ -3514,16 +3514,25 @@ function mergeVerifiedReleaseCharacters(source){
  return [...records.values()];
 }
 function addVerifiedReleaseSupports(cards,skillMap){
- const ids=new Set(cards.map(x=>Number(x.id)));
+  const byId=new Map(cards.map(x=>[Number(x.id),x]));
  for(const p of JP_VERIFIED_RELEASES.supports||[]){
-  const id=Number(p?.id);if(!Number.isInteger(id)||ids.has(id)||p?.rarity!=='SSR'||!p?.name||!p?.characterName)continue;
+   const id=Number(p?.id);if(!Number.isInteger(id)||p?.rarity!=='SSR'||!p?.name||!p?.characterName)continue;
+   const existing=byId.get(id);
+   if(existing){
+    // 저장된 임시 카드에도 검증한 그림과 힌트를 반영합니다. 원본의 상세 데이터는 유지합니다.
+    if(existing.reviewStatus==='official_release_only'){
+     if(p.imageUrl)existing.image=p.imageUrl;
+     if(p.hintSkillIds?.length)existing.hints=p.hintSkillIds.map(sid=>makeSkill(skillMap.get(Number(sid)))).filter(Boolean);
+    }
+    continue;
+   }
   cards.push({id,title:p.title||parseName(p.name).title,character:p.characterName,jpName:p.name,
    englishName:'',krName:koChar(p.characterName),type:normalizeType(p.type),
-   image:supportPrimaryImageUrl(id),imageFallbacks:supportImageFallbacks(id),
+    image:p.imageUrl||supportPrimaryImageUrl(id),imageFallbacks:supportImageFallbacks(id),
    supportEffects:[],supportUnique:null,hints:(p.hintSkillIds||[]).map(sid=>makeSkill(skillMap.get(Number(sid)))).filter(Boolean),
    eventSkillsAll:[],rareEvents:[],catalogSource:'공식 출시 확인 · 상세 스킬/효과 검증 대기',
    reviewStatus:'official_release_only',releaseDate:p.releaseDate||p.releasedOnKr||null});
-  ids.add(id);
+   byId.set(id,cards.at(-1));
  }
  return cards;
 }

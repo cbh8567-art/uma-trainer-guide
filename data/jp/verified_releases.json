@@ -196,12 +196,30 @@
       "type": "stamina",
       "rarity": "SSR",
       "commandId": 105,
-      "hintSkillIds": [],
+      "hintSkillIds": [
+        202652,
+        200722,
+        201102,
+        201112,
+        202602,
+        202742,
+        203052,
+        203432,
+        203642,
+        204042,
+        204472,
+        204692,
+        204722,
+        204842,
+        202692,
+        204222
+      ],
       "eventIds": [],
       "releaseDate": "2026-12-28",
       "reviewStatus": "official_release_only",
       "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
-      "cardUrl": "https://gametora.com/ja/umamusume/supports/30329-katsuragi-ace"
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30329-katsuragi-ace",
+      "imageUrl": "https://media.gametora.com/umamusume/supports/full/small/30329.png"
     },
     {
       "id": 30330,
@@ -212,12 +230,27 @@
       "type": "wit",
       "rarity": "SSR",
       "commandId": 106,
-      "hintSkillIds": [],
+      "hintSkillIds": [
+        204792,
+        200382,
+        201591,
+        201611,
+        202552,
+        202722,
+        203362,
+        203512,
+        203662,
+        204122,
+        204853,
+        204863,
+        204902
+      ],
       "eventIds": [],
       "releaseDate": "2026-12-28",
       "reviewStatus": "official_release_only",
       "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
-      "cardUrl": "https://gametora.com/ja/umamusume/supports/30330-mejiro-bright"
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30330-mejiro-bright",
+      "imageUrl": "https://media.gametora.com/umamusume/supports/full/small/30330.png"
     },
     {
       "id": 30331,
@@ -228,12 +261,24 @@
       "type": "wit",
       "rarity": "SSR",
       "commandId": 106,
-      "hintSkillIds": [],
+      "hintSkillIds": [
+        200462,
+        200512,
+        201661,
+        202032,
+        202172,
+        202792,
+        202802,
+        203032,
+        203472,
+        204812
+      ],
       "eventIds": [],
       "releaseDate": "2026-12-28",
       "reviewStatus": "official_release_only",
       "sourceUrl": "https://umamusume.jp/news/detail?id=3644",
-      "cardUrl": "https://gametora.com/ja/umamusume/supports/30331-tsurumaru-tsuyoshi"
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30331-tsurumaru-tsuyoshi",
+      "imageUrl": "https://media.gametora.com/umamusume/supports/full/small/30331.png"
     }
   ],
   "otherSupports": [

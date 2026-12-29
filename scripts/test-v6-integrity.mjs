@@ -75,6 +75,11 @@ const jpRelease=await read("data/jp/verified_releases.json");
 ok(jpRelease.scope==="jp"&&jpRelease.schemaVersion===1&&index.includes("./data/jp/verified_releases.json"),"verified JP release overlay must load");
 for(const id of [102903,107501,112102,111102])ok(jpRelease.characters.some(x=>Number(x.id)===id&&x.name),"Nov JP character missing: "+id);
 for(const id of [30324,30325,30326,30327,30259,30263,30257,30260])ok(jpRelease.supports.some(x=>Number(x.id)===id&&x.rarity==="SSR"),"verified support fallback missing: "+id);
+for(const [id,count] of [[30329,16],[30330,13],[30331,10]]){
+  const card=jpRelease.supports.find(x=>Number(x.id)===id);
+  ok(Boolean(card)&&card.releaseDate==="2026-12-28"&&card.hintSkillIds?.length===count&&card.imageUrl?.includes(`/supports/full/small/${id}.png`),`JP New Year support ${id} verified image or hints missing`);
+  ok(id>Number(meta.supportMaxId),`JP New Year support ${id} must stay outside KR`);
+}
 // Runtime regression: partial/stale cache or generic upstream card names must
 // still expose the correct title and the exact rare skill choice bundles.
 const verifiedNovCards=[
