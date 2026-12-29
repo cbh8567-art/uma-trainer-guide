@@ -242,26 +242,6 @@
     "eventIds": []
   },
   {
-    "id": 30266,
-    "name": "[この先の未来で]クロノジェネシス",
-    "title": "この先の未来で",
-    "characterName": "クロノジェネシス",
-    "characterId": 1133,
-    "rarity": "SSR",
-    "commandId": 106,
-    "type": "wit",
-    "hintSkillIds": [
-      200142,
-      200482,
-      202472,
-      203052,
-      203142,
-      203232
-    ],
-    "hintLevelUpMax": 0,
-    "eventIds": []
-  },
-  {
     "id": 30267,
     "name": "[カルストンライトオ、猫です]カルストンライトオ",
     "title": "カルストンライトオ、猫です",
@@ -284,51 +264,6 @@
       203071,
       203482,
       203882
-    ],
-    "hintLevelUpMax": 0,
-    "eventIds": []
-  },
-  {
-    "id": 30268,
-    "name": "[今宵、我が君のために]デュランダル",
-    "title": "今宵、我が君のために",
-    "characterName": "デュランダル",
-    "characterId": 1121,
-    "rarity": "SSR",
-    "commandId": 106,
-    "type": "wit",
-    "hintSkillIds": [
-      200152,
-      200362,
-      201452,
-      202382,
-      202922,
-      203152,
-      203762,
-      202402,
-      203892,
-      203902
-    ],
-    "hintLevelUpMax": 0,
-    "eventIds": []
-  },
-  {
-    "id": 30269,
-    "name": "[今日が楽しかったから、]ダンツフレーム",
-    "title": "今日が楽しかったから、",
-    "characterName": "ダンツフレーム",
-    "characterId": 1092,
-    "rarity": "SSR",
-    "commandId": 101,
-    "type": "speed",
-    "hintSkillIds": [
-      200052,
-      200582,
-      200602,
-      202152,
-      202722,
-      202742,
-      203122
     ],
     "hintLevelUpMax": 0,
     "eventIds": []
@@ -1262,6 +1197,71 @@
     "hintLevelUpMax": 0,
     "eventIds": [],
     "reviewStatus": "official_release_only"
+  },
+  {
+    "id": 30266,
+    "name": "[この先の未来で]クロノジェネシス",
+    "title": "この先の未来で",
+    "characterName": "クロノジェネシス",
+    "characterId": 1133,
+    "rarity": "SSR",
+    "commandId": 106,
+    "type": "wit",
+    "hintSkillIds": [
+      200142,
+      200482,
+      202472,
+      203052,
+      203142,
+      203232
+    ],
+    "hintLevelUpMax": 0,
+    "eventIds": []
+  },
+  {
+    "id": 30268,
+    "name": "[今宵、我が君のために]デュランダル",
+    "title": "今宵、我が君のために",
+    "characterName": "デュランダル",
+    "characterId": 1121,
+    "rarity": "SSR",
+    "commandId": 106,
+    "type": "wit",
+    "hintSkillIds": [
+      200152,
+      200362,
+      201452,
+      202382,
+      202922,
+      203152,
+      203762,
+      202402,
+      203892,
+      203902
+    ],
+    "hintLevelUpMax": 0,
+    "eventIds": []
+  },
+  {
+    "id": 30269,
+    "name": "[今日が楽しかったから、]ダンツフレーム",
+    "title": "今日が楽しかったから、",
+    "characterName": "ダンツフレーム",
+    "characterId": 1092,
+    "rarity": "SSR",
+    "commandId": 101,
+    "type": "speed",
+    "hintSkillIds": [
+      200052,
+      200582,
+      200602,
+      202152,
+      202722,
+      202742,
+      203122
+    ],
+    "hintLevelUpMax": 0,
+    "eventIds": []
   },
   {
     "id": 30321,
