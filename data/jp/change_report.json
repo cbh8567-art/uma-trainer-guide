@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
-  "checkedAt": "2026-12-23T00:12:01.966Z",
+  "updated": "2026-12-29",
+  "checkedAt": "2026-12-29T02:31:40.437Z",
   "status": "fatal",
   "summary": {
     "added": 0,
     "removed": 3,
-    "modified": 3
+    "modified": 6
   },
   "collections": {
     "catalog": {
@@ -17,10 +17,13 @@
       "changes": {
         "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 3,
+        "modifiedCount": 6,
         "addedIds": [],
         "removedIds": [],
         "modifiedIds": [
+          "30138",
+          "30139",
+          "30140",
           "30170",
           "30225",
           "30228"
@@ -30,6 +33,18 @@
         "added": [],
         "removed": [],
         "modified": [
+          {
+            "id": "30138",
+            "name": "ナイスネイチャ (SSR)"
+          },
+          {
+            "id": "30139",
+            "name": "メジロマックイーン (SSR)"
+          },
+          {
+            "id": "30140",
+            "name": "トウカイテイオー (SSR)"
+          },
           {
             "id": "30170",
             "name": "キングヘイロー (SSR)"

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
-  "generatedAt": "2026-12-23T00:12:01.966Z",
+  "updated": "2026-12-29",
+  "generatedAt": "2026-12-29T02:31:40.437Z",
   "status": "fatal",
   "snapshotReady": true,
   "sourceHealth": "pass",
   "validation": "fatal",
-  "openReviewItems": 118,
+  "openReviewItems": 121,
   "krCandidateCharacters": 0,
   "krCandidateSupports": 0,
   "scenarioWatch": "verification_required",
   "changeTotals": {
     "added": 0,
     "removed": 3,
-    "modified": 3
+    "modified": 6
   }
 }

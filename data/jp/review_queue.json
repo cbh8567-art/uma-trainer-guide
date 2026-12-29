@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-23",
-  "generatedAt": "2026-12-23T00:12:01.966Z",
-  "openCount": 118,
+  "updated": "2026-12-29",
+  "generatedAt": "2026-12-29T02:31:40.437Z",
+  "openCount": 121,
   "items": [
     {
       "key": "supports:removed:30266",
@@ -13,7 +13,7 @@
       "priority": "critical",
       "status": "open",
       "firstSeenAt": "2026-12-14T00:16:20.607Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
@@ -25,7 +25,7 @@
       "priority": "critical",
       "status": "open",
       "firstSeenAt": "2026-12-19T00:14:47.088Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
@@ -37,7 +37,7 @@
       "priority": "critical",
       "status": "open",
       "firstSeenAt": "2026-12-19T00:14:47.088Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
@@ -89,6 +89,42 @@
       "note": ""
     },
     {
+      "key": "catalog:modified:30138",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30138",
+      "name": "ナイスネイチャ (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T02:31:40.437Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:modified:30139",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30139",
+      "name": "メジロマックイーン (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T02:31:40.437Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:modified:30140",
+      "collection": "catalog",
+      "changeType": "modified",
+      "id": "30140",
+      "name": "トウカイテイオー (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T02:31:40.437Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
+      "note": ""
+    },
+    {
       "key": "catalog:modified:30170",
       "collection": "catalog",
       "changeType": "modified",
@@ -97,7 +133,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
@@ -109,7 +145,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
@@ -121,7 +157,7 @@
       "priority": "high",
       "status": "open",
       "firstSeenAt": "2026-12-15T18:52:32.646Z",
-      "lastSeenAt": "2026-12-23T00:12:01.966Z",
+      "lastSeenAt": "2026-12-29T02:31:40.437Z",
       "note": ""
     },
     {
