@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-29",
   "scope": "jp",
   "note": "원본 스냅샷에 없는 출시검증 캐릭터·SSR 보완. 한국 서버에서 사용 중인 30257/30259/30260/30263 카드도 누락 대비. 원본 우선, 스킬·이벤트 미확인 수치 미기재.",
   "characters": [
@@ -43,6 +43,26 @@
       "sourceUrl": "https://umamusume.jp/news/detail?id=3567",
       "cardUrl": "https://gametora.com/ja/umamusume/characters/111102-air-messiah",
       "portraitUrl": "https://gametora.com/images/umamusume/characters/chara_stand_1111_111102.png"
+    },
+    {
+      "id": 109002,
+      "name": "[青藍なるアネモネ]ヴィルシーナ",
+      "skillsByAwakening": {},
+      "releaseDate": "2026-12-28",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
+      "cardUrl": "https://gametora.com/ja/umamusume/characters/109002-verxina",
+      "portraitUrl": "https://media.gametora.com/umamusume/characters/portrait/trainee/256/109002.png"
+    },
+    {
+      "id": 111702,
+      "name": "[レゾルート・スワン]ウインバリアシオン",
+      "skillsByAwakening": {},
+      "releaseDate": "2026-12-28",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
+      "cardUrl": "https://gametora.com/ja/umamusume/characters/111702-win-variation",
+      "portraitUrl": "https://media.gametora.com/umamusume/characters/portrait/trainee/256/111702.png"
     }
   ],
   "supports": [
@@ -166,6 +186,54 @@
       "eventIds": [],
       "reviewStatus": "reference_fallback_only",
       "sourceUrl": "https://gametora.com/ja/umamusume/supports/30260-mejiro-mcqueen"
+    },
+    {
+      "id": 30329,
+      "name": "[紅蓮を纏いて]カツラギエース",
+      "title": "紅蓮を纏いて",
+      "characterName": "カツラギエース",
+      "characterId": 1104,
+      "type": "stamina",
+      "rarity": "SSR",
+      "commandId": 105,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-12-28",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30329-katsuragi-ace"
+    },
+    {
+      "id": 30330,
+      "name": "[春待月、恵風吹きて]メジロブライト",
+      "title": "春待月、恵風吹きて",
+      "characterName": "メジロブライト",
+      "characterId": 1074,
+      "type": "wit",
+      "rarity": "SSR",
+      "commandId": 106,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-12-28",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3628",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30330-mejiro-bright"
+    },
+    {
+      "id": 30331,
+      "name": "[ゆく年くる年、健やかに]ツルマルツヨシ",
+      "title": "ゆく年くる年、健やかに",
+      "characterName": "ツルマルツヨシ",
+      "characterId": 1073,
+      "type": "wit",
+      "rarity": "SSR",
+      "commandId": 106,
+      "hintSkillIds": [],
+      "eventIds": [],
+      "releaseDate": "2026-12-28",
+      "reviewStatus": "official_release_only",
+      "sourceUrl": "https://umamusume.jp/news/detail?id=3644",
+      "cardUrl": "https://gametora.com/ja/umamusume/supports/30331-tsurumaru-tsuyoshi"
     }
   ],
   "otherSupports": [
