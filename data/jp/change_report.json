@@ -1,29 +1,46 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-29",
-  "checkedAt": "2026-12-29T02:34:27.918Z",
+  "checkedAt": "2026-12-29T06:22:24.548Z",
   "status": "pass",
   "summary": {
-    "added": 0,
+    "added": 3,
     "removed": 0,
     "modified": 0
   },
   "collections": {
     "catalog": {
-      "count": 572,
+      "count": 575,
       "previousCount": 572,
-      "changed": false,
+      "changed": true,
       "status": "pass",
       "changes": {
-        "addedCount": 0,
+        "addedCount": 3,
         "removedCount": 0,
         "modifiedCount": 0,
-        "addedIds": [],
+        "addedIds": [
+          "30329",
+          "30330",
+          "30331"
+        ],
         "removedIds": [],
         "modifiedIds": []
       },
       "details": {
-        "added": [],
+        "added": [
+          {
+            "id": "30329",
+            "name": "カツラギエース (SSR)"
+          },
+          {
+            "id": "30330",
+            "name": "メジロブライト (SSR)"
+          },
+          {
+            "id": "30331",
+            "name": "ツルマルツヨシ (SSR)"
+          }
+        ],
         "removed": [],
         "modified": []
       }

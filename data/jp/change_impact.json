@@ -1,17 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T02:34:27.876Z",
-  "event": "push",
-  "sha": "19a1a91c6b1a2b7c5e6483c2417c4ce564bf2295",
+  "generatedAt": "2026-12-29T06:22:24.482Z",
+  "event": "schedule",
+  "sha": "76c6ab336245215ad2947eacd75110bf4320dbd7",
   "changedFiles": [
-    ".github/workflows/browser-smoke.yml",
-    ".github/workflows/sync-jp-data.yml"
+    ".github/workflows/browser-smoke.yml"
   ],
   "categories": {
     "app": [],
-    "pipeline": [
-      ".github/workflows/sync-jp-data.yml"
-    ],
+    "pipeline": [],
     "jpData": [],
     "krData": [],
     "commonData": [],
@@ -19,7 +16,7 @@
       ".github/workflows/browser-smoke.yml"
     ]
   },
-  "impactLevel": "high",
-  "fullTest": true,
+  "impactLevel": "low",
+  "fullTest": false,
   "deploySmoke": false
 }

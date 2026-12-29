@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "updated": "2026-12-29",
-  "generatedAt": "2026-12-29T02:34:27.918Z",
-  "openCount": 121,
+  "generatedAt": "2026-12-29T06:22:24.548Z",
+  "openCount": 124,
   "items": [
     {
       "key": "supports:removed:30266",
@@ -86,6 +86,42 @@
       "status": "open",
       "firstSeenAt": "2026-10-02T00:37:28.902Z",
       "lastSeenAt": "2026-10-02T00:37:28.902Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30329",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30329",
+      "name": "カツラギエース (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T06:22:24.548Z",
+      "lastSeenAt": "2026-12-29T06:22:24.548Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30330",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30330",
+      "name": "メジロブライト (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T06:22:24.548Z",
+      "lastSeenAt": "2026-12-29T06:22:24.548Z",
+      "note": ""
+    },
+    {
+      "key": "catalog:added:30331",
+      "collection": "catalog",
+      "changeType": "added",
+      "id": "30331",
+      "name": "ツルマルツヨシ (SSR)",
+      "priority": "high",
+      "status": "open",
+      "firstSeenAt": "2026-12-29T06:22:24.548Z",
+      "lastSeenAt": "2026-12-29T06:22:24.548Z",
       "note": ""
     },
     {
