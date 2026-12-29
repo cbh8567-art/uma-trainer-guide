@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updated": "2026-12-29",
   "status": "pass",
-  "checkedAt": "2026-12-29T02:32:57.171Z",
+  "checkedAt": "2026-12-29T02:34:27.918Z",
   "fatal": [],
   "warnings": [],
   "collections": {
@@ -18,49 +18,17 @@
       "changes": {
         "addedCount": 0,
         "removedCount": 0,
-        "modifiedCount": 6,
+        "modifiedCount": 0,
         "addedIds": [],
         "removedIds": [],
-        "modifiedIds": [
-          "30138",
-          "30139",
-          "30140",
-          "30170",
-          "30225",
-          "30228"
-        ]
+        "modifiedIds": []
       },
       "changeDetails": {
         "added": [],
         "removed": [],
-        "modified": [
-          {
-            "id": "30138",
-            "name": "ナイスネイチャ (SSR)"
-          },
-          {
-            "id": "30139",
-            "name": "メジロマックイーン (SSR)"
-          },
-          {
-            "id": "30140",
-            "name": "トウカイテイオー (SSR)"
-          },
-          {
-            "id": "30170",
-            "name": "キングヘイロー (SSR)"
-          },
-          {
-            "id": "30225",
-            "name": "マチカネフクキタル (SSR)"
-          },
-          {
-            "id": "30228",
-            "name": "シンボリクリスエス (SSR)"
-          }
-        ]
+        "modified": []
       },
-      "changed": true
+      "changed": false
     },
     "supports": {
       "source": "https://raw.githubusercontent.com/Tsuyuchan-jp/umamusume-data/main/data/supports.json",
@@ -192,6 +160,6 @@
   "changeTotals": {
     "added": 0,
     "removed": 0,
-    "modified": 6
+    "modified": 0
   }
 }
