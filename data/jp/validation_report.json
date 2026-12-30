@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "status": "pass",
-  "checkedAt": "2026-12-29T06:22:24.548Z",
+  "checkedAt": "2026-12-30T00:12:34.035Z",
   "fatal": [],
   "warnings": [],
   "collections": {
@@ -12,40 +12,23 @@
       "contentSha256": "9cc1fc83594c22e6f81b34100b989cc6779ec7e532cfdf4d1d5ef114377d4749",
       "duplicateIds": [],
       "status": "pass",
-      "previousCount": 572,
+      "previousCount": 575,
       "removedCount": 0,
       "removedRatio": 0,
       "changes": {
-        "addedCount": 3,
+        "addedCount": 0,
         "removedCount": 0,
         "modifiedCount": 0,
-        "addedIds": [
-          "30329",
-          "30330",
-          "30331"
-        ],
+        "addedIds": [],
         "removedIds": [],
         "modifiedIds": []
       },
       "changeDetails": {
-        "added": [
-          {
-            "id": "30329",
-            "name": "カツラギエース (SSR)"
-          },
-          {
-            "id": "30330",
-            "name": "メジロブライト (SSR)"
-          },
-          {
-            "id": "30331",
-            "name": "ツルマルツヨシ (SSR)"
-          }
-        ],
+        "added": [],
         "removed": [],
         "modified": []
       },
-      "changed": true
+      "changed": false
     },
     "supports": {
       "source": "https://raw.githubusercontent.com/Tsuyuchan-jp/umamusume-data/main/data/supports.json",
@@ -175,7 +158,7 @@
     "missingSupportHintSkillIds": []
   },
   "changeTotals": {
-    "added": 3,
+    "added": 0,
     "removed": 0,
     "modified": 0
   }

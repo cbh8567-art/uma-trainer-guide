@@ -1,30 +1,11 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-29",
-  "generatedAt": "2026-12-29T06:22:24.548Z",
+  "updated": "2026-12-30",
+  "generatedAt": "2026-12-30T00:12:34.035Z",
   "status": "verification_required",
   "characters": [],
-  "supports": [
-    {
-      "id": 30329,
-      "name": "カツラギエース (SSR)",
-      "status": "verification_required",
-      "reason": "ID is above current KR verified support boundary 30269; verify KR release before promotion."
-    },
-    {
-      "id": 30330,
-      "name": "メジロブライト (SSR)",
-      "status": "verification_required",
-      "reason": "ID is above current KR verified support boundary 30269; verify KR release before promotion."
-    },
-    {
-      "id": 30331,
-      "name": "ツルマルツヨシ (SSR)",
-      "status": "verification_required",
-      "reason": "ID is above current KR verified support boundary 30269; verify KR release before promotion."
-    }
-  ],
-  "supportMaxId": 30269,
+  "supports": [],
+  "supportMaxId": 30270,
   "notes": [
     "JP changes never auto-promote to KR.",
     "Character candidates are checked against KR uma allowlist.",

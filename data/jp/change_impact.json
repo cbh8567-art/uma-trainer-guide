@@ -1,22 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T06:22:24.482Z",
-  "event": "schedule",
-  "sha": "76c6ab336245215ad2947eacd75110bf4320dbd7",
+  "generatedAt": "2026-12-30T00:12:33.976Z",
+  "event": "push",
+  "sha": "65f190f5599ddecc4745c64226fcf4a657e3b22a",
   "changedFiles": [
-    ".github/workflows/browser-smoke.yml"
+    "data/kr/server_meta.json",
+    "data/kr/uma_ids.json",
+    "index.html",
+    "scripts/test-v6-integrity.mjs"
   ],
   "categories": {
-    "app": [],
-    "pipeline": [],
+    "app": [
+      "index.html"
+    ],
+    "pipeline": [
+      "scripts/test-v6-integrity.mjs"
+    ],
     "jpData": [],
-    "krData": [],
+    "krData": [
+      "data/kr/server_meta.json",
+      "data/kr/uma_ids.json"
+    ],
     "commonData": [],
-    "other": [
-      ".github/workflows/browser-smoke.yml"
-    ]
+    "other": []
   },
-  "impactLevel": "low",
-  "fullTest": false,
-  "deploySmoke": false
+  "impactLevel": "high",
+  "fullTest": true,
+  "deploySmoke": true
 }
