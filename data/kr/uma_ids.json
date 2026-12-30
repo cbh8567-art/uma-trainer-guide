@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
-  "count": 222,
+  "updated": "2026-12-30",
+  "count": 223,
   "ids": [
     100101,
     100102,
@@ -171,6 +171,7 @@
     107802,
     107901,
     108001,
+    108101,
     108201,
     108301,
     108302,
@@ -226,6 +227,6 @@
     113201,
     113301
   ],
-  "source": "카카오게임즈 2026-12-18 공식 공지 및 한국 서버 실제 실장",
-  "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016"
+  "source": "카카오게임즈 공식 픽업 공지 및 한국 서버 2026-12-29 실장",
+  "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023"
 }

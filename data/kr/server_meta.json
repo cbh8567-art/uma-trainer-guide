@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
-  "supportMaxId": 30269,
-  "supportSource": "카카오게임즈 2026-12-18 공식 공지 및 한국 서버 실제 실장: SSR 칼스톤 라이트 오·뒤랑달, 이벤트 보상 SSR 단츠 플레임",
-  "supportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
+  "updated": "2026-12-30",
+  "supportMaxId": 30270,
+  "supportSource": "카카오게임즈 공식 픽업 공지 및 한국 서버 2026-12-29 실장",
+  "supportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023",
   "latestVerifiedSupport": {
-    "id": 30269,
-    "name": "단츠 플레임 이벤트 SSR",
-    "released": "2026-12-18"
+    "id": 30270,
+    "name": "[Inseparable] 다이이치 루비",
+    "released": "2026-12-29"
   },
   "legendsGroupSupport": {
     "id": 30241,
     "name": "[이끄는 빛] 전설을 구현한 자"
   },
-  "umaSource": "카카오게임즈 2026-12-18 공식 공지 및 한국 서버 실제 실장",
-  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
-  "implementedUmaCards": 222,
+  "umaSource": "카카오게임즈 공식 픽업 공지 및 한국 서버 2026-12-29 실장",
+  "umaSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023",
+  "implementedUmaCards": 223,
   "latestVerifiedUma": {
-    "id": 110602,
-    "name": "히시 미라클(신규 의상)",
-    "released": "2026-12-18"
+    "id": 108101,
+    "name": "[Red Devil Gear] 에스푸아르 시티",
+    "released": "2026-12-29"
   },
   "recentSupportIdFloor": 30256,
   "verifiedRecentSupportIds": [
@@ -36,14 +36,15 @@
     30266,
     30267,
     30268,
-    30269
+    30269,
+    30270
   ],
-  "recentSupportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1016",
+  "recentSupportSourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023",
   "latestReleasedSupport": {
-    "id": 30269,
-    "name": "단츠 플레임 이벤트 SSR",
-    "released": "2026-12-18",
-    "method": "스토리 이벤트 「말・마음・울려라」 보상"
+    "id": 30270,
+    "name": "[Inseparable] 다이이치 루비",
+    "released": "2026-12-29",
+    "method": "픽업 서포트 카드 뽑기"
   },
   "recentReleases": [
     {
@@ -166,6 +167,20 @@
       "releaseDate": "2026-12-18",
       "method": "스토리 이벤트 「말・마음・울려라」 보상",
       "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1019"
+    },
+    {
+      "kind": "character",
+      "id": 108101,
+      "name": "[Red Devil Gear] 에스푸아르 시티",
+      "releaseDate": "2026-12-29",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023"
+    },
+    {
+      "kind": "support",
+      "id": 30270,
+      "name": "[Inseparable] 다이이치 루비",
+      "releaseDate": "2026-12-29",
+      "sourceUrl": "https://cafe.daum.net/umamusume-kor/ZBhv/1023"
     }
   ]
 }
